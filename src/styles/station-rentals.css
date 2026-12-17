@@ -1,0 +1,869 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   GLOBAL PAGE STYLES
+========================================= */
+
+.station-rentals-page {
+  --sr-navy: #081c50;
+  --sr-blue: #164bd5;
+  --sr-purple: #6c12c9;
+  --sr-gold: #f5ce55;
+  --sr-ink: #101b43;
+  --sr-body: #29314e;
+  --sr-lilac: #f5f2ff;
+
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: var(--sr-ink);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.station-rentals-page *,
+.station-rentals-page *::before,
+.station-rentals-page *::after {
+  box-sizing: border-box;
+}
+
+.station-rentals-page h1,
+.station-rentals-page h2,
+.station-rentals-page h3 {
+  font-family: 'Oswald', sans-serif;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.station-rentals-page p {
+  line-height: 1.55;
+}
+
+.station-rentals-page em {
+  font-style: normal;
+  color: var(--sr-purple);
+}
+
+.sr-wrap {
+  width: min(1200px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+/* =========================================
+   HERO IMAGE
+   IMAGE ONLY - NO TEXT OR OVERLAY
+========================================= */
+
+.sr-hero-image {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  background: #ffffff;
+}
+
+.sr-hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* =========================================
+   INTRODUCTION SECTION
+========================================= */
+
+.sr-intro {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.82fr) 1.18fr;
+  align-items: center;
+  gap: 42px;
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+
+.sr-photo {
+  display: block;
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+  object-position: center;
+  border: 4px solid var(--sr-gold);
+  border-radius: 30px;
+}
+
+.sr-intro-photo {
+  object-position: center;
+}
+
+.sr-copy-block {
+  min-width: 0;
+}
+
+.sr-copy-block p {
+  font-size: 14px;
+  color: var(--sr-body);
+  margin: 13px 0 0;
+}
+
+.sr-heading-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.sr-icon-tile {
+  width: 62px;
+  height: 62px;
+  flex: 0 0 62px;
+  display: grid;
+  place-items: center;
+  background: #fff2c9;
+  color: var(--sr-navy);
+  border-radius: 17px;
+}
+
+.sr-heading-row h2 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(27px, 3.1vw, 37px);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.sr-gold-rule {
+  display: block;
+  width: 62px;
+  height: 4px;
+  background: var(--sr-gold);
+  margin-top: 13px;
+  border-radius: 5px;
+}
+
+/* =========================================
+   RENTAL OPTIONS SECTION
+========================================= */
+
+.sr-options {
+  padding: 30px 0 38px;
+  background: linear-gradient(
+    120deg,
+    #ffffff 0%,
+    #f6f3ff 100%
+  );
+}
+
+.sr-section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sr-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 9px 22px;
+  border-radius: 30px;
+  background: #fff0be;
+  color: var(--sr-ink);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.sr-section-heading h2 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 800;
+  font-size: clamp(27px, 3.4vw, 39px);
+  margin: 14px 0 8px;
+  line-height: 1.2;
+}
+
+.sr-section-heading p {
+  margin: 0;
+  color: var(--sr-body);
+  font-size: 14px;
+}
+
+/* RENTAL CARDS */
+
+.sr-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.sr-rental-card {
+  position: relative;
+  min-width: 0;
+  border: 1px solid #d9d9ed;
+  border-radius: 24px;
+  padding: 22px 20px 12px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 8px 22px rgba(23, 32, 74, 0.06);
+  overflow: hidden;
+}
+
+.sr-card-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.sr-number {
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  font-style: italic;
+  color: #ffffff;
+  width: 84px;
+  height: 72px;
+  flex: 0 0 84px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px 0 25px 0;
+  margin: -22px 0 0 -20px;
+}
+
+.sr-blue-card .sr-number,
+.sr-blue-card .sr-card-footer {
+  background: linear-gradient(
+    110deg,
+    #1655d7,
+    #1044b6
+  );
+}
+
+.sr-purple-card .sr-number,
+.sr-purple-card .sr-card-footer {
+  background: linear-gradient(
+    110deg,
+    #6f1bc5,
+    #5915aa
+  );
+}
+
+.sr-card-top > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.sr-card-top small {
+  display: block;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 800;
+  color: var(--sr-blue);
+  margin-bottom: 3px;
+}
+
+.sr-purple-card .sr-card-top small {
+  color: var(--sr-purple);
+}
+
+.sr-card-top h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(19px, 2vw, 23px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.sr-card-icon {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: #e6edff;
+  color: var(--sr-blue);
+}
+
+.sr-purple-card .sr-card-icon {
+  background: #f0e3ff;
+  color: var(--sr-purple);
+}
+
+.sr-card-description {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--sr-body);
+  margin: 13px 0 17px 95px;
+  min-height: 39px;
+}
+
+/* BENEFIT LIST */
+
+.sr-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.sr-benefits li {
+  min-width: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #101a3d;
+}
+
+.sr-check {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+  border-radius: 50%;
+  background: #dce7ff;
+  color: #174cc9;
+  display: grid;
+  place-items: center;
+}
+
+.sr-purple-card .sr-check {
+  background: #eee0ff;
+  color: #6815bd;
+}
+
+/* CARD FOOTER STRIPS */
+
+.sr-card-footer {
+  border-radius: 12px;
+  color: #ffffff;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 800;
+  font-style: italic;
+  padding: 10px;
+  margin-top: 18px;
+}
+
+/* =========================================
+   WORKING ARRANGEMENT SECTION
+========================================= */
+
+.sr-goals {
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+
+.sr-goals-photo {
+  height: 245px;
+  object-position: center;
+}
+
+/* =========================================
+   PROFESSIONAL CATEGORIES
+========================================= */
+
+.sr-professionals {
+  background: linear-gradient(
+    115deg,
+    #f7f4ff,
+    #ffffff
+  );
+  padding: 32px 0 38px;
+}
+
+.sr-professional-intro {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.sr-professional-intro > p {
+  border-left: 1px solid #b8b3d1;
+  padding-left: 28px;
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--sr-body);
+  line-height: 1.6;
+}
+
+/* PROFESSIONAL GRID */
+
+.sr-profession-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 26px;
+}
+
+.sr-profession {
+  min-width: 0;
+  min-height: 86px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: var(--sr-navy);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d4d3e9;
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sr-profession:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(25, 31, 76, 0.08);
+}
+
+.sr-profession svg {
+  color: var(--sr-purple);
+}
+
+.sr-profession b {
+  font-size: 12.5px;
+  text-align: center;
+}
+
+/* =========================================
+   APPLICATION CTA
+========================================= */
+
+.sr-cta {
+  width: min(1200px, calc(100% - 64px));
+  min-height: 145px;
+  margin: 34px auto 0;
+  padding: 25px 32px;
+  border-radius: 24px;
+
+  display: grid;
+  grid-template-columns: 85px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 25px;
+
+  color: #ffffff;
+
+  background: linear-gradient(
+    105deg,
+    #071d56 0%,
+    #1245bd 55%,
+    #3510a2 100%
+  );
+
+  box-shadow: 0 12px 28px rgba(10, 26, 75, 0.15);
+}
+
+/* CTA ICON */
+
+.sr-cta-icon-wrap {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffda63;
+  border-right: 2px solid #ffda63;
+  padding-right: 22px;
+}
+
+/* CTA TEXT */
+
+.sr-cta-copy {
+  min-width: 0;
+}
+
+.sr-cta-copy h2 {
+  color: #ffffff !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(21px, 2.3vw, 30px);
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 9px;
+}
+
+.sr-cta-copy p {
+  color: #ffffff !important;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* CTA BUTTON */
+
+.sr-cta-button {
+  min-height: 58px;
+  padding: 15px 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border-radius: 17px;
+
+  background: linear-gradient(
+    110deg,
+    #ffe28b,
+    #f5c43f
+  );
+
+  color: #101a3d !important;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.sr-cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================
+   EXISTING FOOTER SPACING
+   Footer design comes from Footer.jsx
+========================================= */
+
+.station-rentals-page > footer {
+  margin-top: 48px;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+  .sr-card-description {
+    margin-left: 0;
+  }
+
+  .sr-number {
+    width: 72px;
+    flex-basis: 72px;
+  }
+
+  .sr-card-top {
+    gap: 11px;
+  }
+
+  .sr-profession-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .sr-wrap {
+    width: min(100% - 40px, 720px);
+  }
+
+  .sr-intro {
+    gap: 25px;
+  }
+
+  .sr-card-grid {
+    gap: 15px;
+  }
+
+  .sr-rental-card {
+    padding: 18px 14px 12px;
+  }
+
+  .sr-number {
+    margin: -18px 0 0 -14px;
+  }
+
+  .sr-card-icon {
+    width: 50px;
+    height: 50px;
+    flex-basis: 50px;
+  }
+
+  .sr-card-top h3 {
+    font-size: 19px;
+  }
+
+  .sr-benefits {
+    gap: 11px 10px;
+  }
+
+  .sr-benefits li {
+    font-size: 11.5px;
+  }
+
+  .sr-professional-intro {
+    gap: 20px;
+  }
+
+  .sr-cta {
+    width: calc(100% - 40px);
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .sr-cta-button {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+  .sr-wrap {
+    width: calc(100% - 32px);
+  }
+
+  /* HERO */
+
+  .sr-hero-image {
+    width: 100%;
+  }
+
+  .sr-hero-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* INTRODUCTION */
+
+  .sr-intro {
+    grid-template-columns: 1fr;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    gap: 20px;
+  }
+
+  .sr-photo {
+    height: 210px;
+    border-radius: 23px;
+  }
+
+  .sr-heading-row {
+    gap: 13px;
+  }
+
+  .sr-icon-tile {
+    width: 53px;
+    height: 53px;
+    flex-basis: 53px;
+    border-radius: 14px;
+  }
+
+  .sr-heading-row h2 {
+    font-size: 27px;
+  }
+
+  .sr-copy-block p {
+    font-size: 13px;
+  }
+
+  /* RENTAL OPTIONS */
+
+  .sr-options {
+    padding: 25px 0;
+  }
+
+  .sr-section-heading {
+    margin-bottom: 22px;
+  }
+
+  .sr-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .sr-section-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .sr-eyebrow {
+    font-size: 11px;
+    padding: 8px 15px;
+  }
+
+  .sr-card-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .sr-rental-card {
+    padding: 20px 16px 12px;
+    border-radius: 19px;
+  }
+
+  .sr-number {
+    margin: -20px 0 0 -16px;
+    width: 74px;
+    height: 67px;
+    flex-basis: 74px;
+    font-size: 42px;
+  }
+
+  .sr-card-top {
+    gap: 12px;
+  }
+
+  .sr-card-top h3 {
+    font-size: 19px;
+  }
+
+  .sr-card-top small {
+    font-size: 10px;
+  }
+
+  .sr-card-icon {
+    width: 47px;
+    height: 47px;
+    flex-basis: 47px;
+    border-radius: 13px;
+  }
+
+  .sr-card-description {
+    margin: 13px 0 16px;
+    font-size: 12.5px;
+    min-height: auto;
+  }
+
+  .sr-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 9px;
+  }
+
+  .sr-benefits li {
+    font-size: 11.5px;
+    gap: 7px;
+  }
+
+  .sr-check {
+    width: 19px;
+    height: 19px;
+    flex-basis: 19px;
+  }
+
+  .sr-card-footer {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  /* WORKING ARRANGEMENT */
+
+  .sr-goals {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+
+  .sr-goals-photo {
+    height: 210px;
+  }
+
+  /* PROFESSIONALS */
+
+  .sr-professionals {
+    padding: 25px 0 30px;
+  }
+
+  .sr-professional-intro {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .sr-professional-intro > p {
+    border-left: 0;
+    border-top: 1px solid #b8b3d1;
+    padding: 16px 0 0;
+    font-size: 12.5px;
+  }
+
+  .sr-profession-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .sr-profession {
+    min-height: 80px;
+    border-radius: 13px;
+  }
+
+  .sr-profession b {
+    font-size: 12px;
+  }
+
+  /* CTA */
+
+  .sr-cta {
+    width: calc(100% - 32px);
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 24px 19px;
+    gap: 15px;
+    border-radius: 18px;
+    margin-top: 25px;
+  }
+
+  .sr-cta-icon-wrap {
+    min-height: auto;
+    border-right: 0;
+    border-bottom: 2px solid #f5ce55;
+    padding: 0 0 14px;
+    justify-content: center;
+  }
+
+  .sr-cta-copy h2 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .sr-cta-copy p {
+    font-size: 13px;
+  }
+
+  .sr-cta-button {
+    grid-column: 1;
+    width: 100%;
+    min-height: 54px;
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  /* EXISTING FOOTER */
+
+  .station-rentals-page > footer {
+    margin-top: 32px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 380px) {
+  .sr-wrap {
+    width: calc(100% - 24px);
+  }
+
+  .sr-heading-row h2 {
+    font-size: 23px;
+  }
+
+  .sr-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .sr-card-top h3 {
+    font-size: 17px;
+  }
+
+  .sr-profession-grid {
+    gap: 8px;
+  }
+
+  .sr-profession b {
+    font-size: 11px;
+  }
+
+  .sr-cta {
+    width: calc(100% - 24px);
+  }
+}

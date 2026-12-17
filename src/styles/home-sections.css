@@ -1,0 +1,338 @@
+
+/* =========================================
+   COMMON STYLES
+========================================= */
+
+.home-section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-purple);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 20px;
+}
+
+.home-section-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 15px;
+  padding: 14px 23px;
+  border-radius: 9px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.home-section-btn:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SECTION 1 - MORE THAN A WORKSPACE
+========================================= */
+
+.home-intro-section {
+  padding: 30px;
+  background: #fff;
+}
+
+.home-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.home-intro-image {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: var(--shadow-card);
+  background: #f5f3ff;
+}
+
+.home-intro-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.home-intro-content h2,
+.home-ambition-content h2,
+.home-locations-heading h2 {
+  margin-bottom: 22px;
+  font-size: clamp(30px, 3.5vw, 45px);
+  line-height: 1.2;
+}
+
+.home-intro-content h2 span,
+.home-ambition-content h2 span,
+.home-locations-heading h2 span {
+  color: var(--color-primary);
+}
+
+.home-intro-content p,
+.home-ambition-content p,
+.home-locations-heading p {
+  margin-bottom: 17px;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   SECTION 2 - STUDIO EXPERIENCE
+========================================= */
+
+.home-ambition-section {
+  padding: 90px 0;
+  background: var(--color-background);
+}
+
+.home-ambition-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.home-ambition-image {
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: var(--shadow-card);
+}
+
+.home-ambition-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-image-label {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(9, 41, 168, 0.92);
+  color: #fff;
+}
+
+.home-image-label span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--color-gold);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-image-label strong {
+  font-size: 19px;
+}
+
+
+/* =========================================
+   SECTION 3 - LOCATIONS
+========================================= */
+
+.home-locations-section {
+  padding: 90px 0;
+  background: #fff;
+}
+
+.home-locations-heading {
+  max-width: 760px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.home-locations-heading .home-section-tag {
+  justify-content: center;
+}
+
+.home-location-feature {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  overflow: hidden;
+  border-radius: 22px;
+  background: var(--color-background);
+  box-shadow: var(--shadow-card);
+}
+
+.home-location-image {
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.home-location-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-location-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 45px;
+}
+
+.home-location-content > span {
+  color: var(--color-purple);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.home-location-content h3 {
+  margin: 16px 0 24px;
+  font-size: clamp(25px, 3vw, 35px);
+}
+
+.home-location-names {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.home-location-names span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.home-location-names svg {
+  color: var(--color-primary);
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .home-intro-grid,
+  .home-ambition-grid {
+    gap: 35px;
+  }
+
+  .home-intro-image {
+    height: 360px;
+    min-height: 360px;
+  }
+
+  .home-location-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .home-location-image {
+    height: 350px;
+    min-height: 350px;
+  }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+  .home-intro-section,
+  .home-ambition-section,
+  .home-locations-section {
+    padding: 55px 0;
+  }
+
+  .home-intro-grid,
+  .home-ambition-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .home-intro-image {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .home-intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .home-ambition-image {
+    height: 330px;
+  }
+
+  .home-location-image {
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .home-location-content {
+    padding: 28px 23px;
+  }
+
+  .home-section-btn {
+    width: 100%;
+  }
+
+  .home-section-tag {
+    font-size: 11px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+  .home-intro-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .home-ambition-image {
+    height: 280px;
+  }
+
+  .home-location-image {
+    height: 230px;
+    min-height: 230px;
+  }
+
+  .home-intro-content h2,
+  .home-ambition-content h2,
+  .home-locations-heading h2 {
+    font-size: 28px;
+  }
+}

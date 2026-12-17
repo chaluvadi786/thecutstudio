@@ -1,0 +1,123 @@
+
+/* =========================================
+   THE CUT STUDIO - SCROLL TO TOP
+========================================= */
+
+.scroll-to-top {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 999;
+
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #F5CF55;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #7900E8,
+    #0929A8
+  );
+
+  color: #FFFFFF;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.22),
+    0 0 0 5px rgba(121, 0, 232, 0.10);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transform: translateY(18px) scale(0.85);
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Visible state */
+
+.scroll-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+/* Hover effect */
+
+.scroll-to-top:hover {
+  background: #F5CF55;
+  color: #0929A8;
+
+  transform: translateY(-5px) scale(1.05);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.25),
+    0 0 0 6px rgba(245, 207, 85, 0.15);
+}
+
+/* Icon */
+
+.scroll-to-top svg {
+  transition: transform 0.3s ease;
+}
+
+.scroll-to-top:hover svg {
+  transform: translateY(-3px);
+}
+
+/* Keyboard focus */
+
+.scroll-to-top:focus-visible {
+  outline: 3px solid #F5CF55;
+  outline-offset: 5px;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .scroll-to-top {
+    right: 20px;
+    bottom: 22px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .scroll-to-top {
+    right: 16px;
+    bottom: 18px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .scroll-to-top svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-to-top,
+  .scroll-to-top svg {
+    transition: none;
+  }
+}

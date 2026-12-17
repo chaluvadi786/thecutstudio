@@ -1,0 +1,42 @@
+
+:root {
+  /* Primary Brand Colours */
+  --color-primary: #123FE5;
+  --color-primary-dark: #0929A8;
+  --color-primary-light: #3975FF;
+
+  /* Brand Highlights */
+  --color-gold: #F5CF55;
+  --color-purple: #7900E8;
+  --color-green: #00C957;
+  --color-orange: #F4A340;
+
+  /* Background Colours */
+  --color-background: #F5F3FF;
+  --color-surface: #FFFFFF;
+  --color-blue-light: #E7F0FF;
+  --color-purple-light: #F1E6FF;
+  --color-green-light: #E4FFEF;
+
+  /* Text Colours */
+  --color-heading: #10266E;
+  --color-text: #343B58;
+  --color-muted: #707895;
+
+  --font-primary: 'Oswald', sans-serif;
+  --font-secondary: 'DM Sans', sans-serif;
+
+  /* Layout */
+  --container-width: 1280px;
+  --section-spacing: 90px;
+
+  /* UI */
+  --radius-small: 8px;
+  --radius-medium: 16px;
+  --radius-large: 28px;
+
+  --shadow-card: 0 10px 35px rgba(18, 63, 229, 0.09);
+  --shadow-button: 0 6px 20px rgba(18, 63, 229, 0.2);
+
+  --transition: all 0.3s ease;
+}

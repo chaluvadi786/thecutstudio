@@ -1,0 +1,356 @@
+
+/* =========================================
+   THE CUT STUDIO - PREMIUM FOOTER
+   Charcoal | Purple | Gold
+========================================= */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 0 0;
+  color: #F7F3EC;
+  background:
+    radial-gradient(
+      circle at 5% 0%,
+      rgba(121, 0, 232, 0.19),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 95% 100%,
+      rgba(245, 207, 85, 0.09),
+      transparent 30%
+    ),
+    #17151D;
+}
+
+/* Decorative top line */
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #7900E8,
+    #F5CF55,
+    #7900E8
+  );
+}
+
+/* Main footer layout */
+
+.footer-main {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.2fr;
+  gap: 42px;
+  padding-bottom: 55px;
+}
+
+/* =========================================
+   BRAND SECTION
+========================================= */
+
+.footer-brand {
+  max-width: 350px;
+}
+
+.footer-brand img {
+  display: block;
+  width: 215px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 23px;
+}
+
+.footer-brand p {
+  margin-bottom: 13px;
+  color: #C7C1D0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.footer-brand p:first-of-type {
+  color: #F5CF55;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+/* =========================================
+   FOOTER HEADINGS
+========================================= */
+
+.footer-main h3 {
+  position: relative;
+  display: inline-block;
+  margin: 7px 0 28px;
+  padding-bottom: 12px;
+  color: #F5CF55;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.footer-main h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 42px;
+  height: 3px;
+  border-radius: 5px;
+  background: #7900E8;
+}
+
+/* =========================================
+   FOOTER COLUMNS
+========================================= */
+
+.footer-links,
+.footer-locations,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+/* Footer links */
+
+.footer-links a,
+.footer-locations a,
+.footer-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #D4CFDB;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.footer-links a:hover,
+.footer-locations a:hover,
+.footer-contact a:hover {
+  color: #F5CF55;
+  transform: translateX(5px);
+}
+
+/* Location icons */
+
+.footer-locations a svg {
+  flex-shrink: 0;
+  color: #A56AFF;
+  transition: color 0.25s ease;
+}
+
+.footer-locations a:hover svg {
+  color: #F5CF55;
+}
+
+/* Contact icons */
+
+.footer-contact a svg {
+  flex-shrink: 0;
+  color: #F5CF55;
+}
+
+/* =========================================
+   CONTACT CTA
+========================================= */
+
+.footer-contact-link {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 9px;
+  padding: 12px 17px;
+  border: 1px solid rgba(245, 207, 85, 0.6);
+  border-radius: 8px;
+  background: linear-gradient(
+    110deg,
+    #7900E8,
+    #4E00A8
+  );
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  transition: all 0.3s ease !important;
+}
+
+.footer-contact-link:hover {
+  color: #17151D !important;
+  background: #F5CF55;
+  border-color: #F5CF55;
+  transform: translateY(-3px) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+}
+
+.footer-contact-link svg {
+  color: inherit !important;
+}
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.footer-bottom {
+  position: relative;
+  padding: 23px 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.11);
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #AFA9B8;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+/* =========================================
+   LARGE TABLETS
+========================================= */
+
+@media (max-width: 1100px) {
+  .footer-main {
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 40px 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 500px;
+  }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+  .site-footer {
+    padding-top: 60px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 42px 30px;
+    padding-bottom: 42px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+  }
+
+  .footer-brand img {
+    width: 195px;
+  }
+
+  .footer-main h3 {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .site-footer {
+    padding-top: 48px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-bottom: 38px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-brand img {
+    width: 185px;
+    margin-bottom: 18px;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-main h3 {
+    margin-bottom: 20px;
+  }
+
+  .footer-links,
+  .footer-locations,
+  .footer-contact {
+    gap: 13px;
+  }
+
+  .footer-links a,
+  .footer-locations a,
+  .footer-contact a {
+    font-size: 13px;
+  }
+
+  .footer-contact-link {
+    margin-top: 5px;
+  }
+
+  .footer-bottom {
+    padding: 20px 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .footer-brand img {
+    width: 165px;
+  }
+
+  .footer-main {
+    gap: 30px;
+  }
+
+  .footer-main h3 {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-links a,
+  .footer-locations a,
+  .footer-contact a,
+  .footer-contact-link,
+  .footer-locations a svg {
+    transition: none;
+  }
+}

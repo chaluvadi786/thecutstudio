@@ -1,0 +1,11 @@
+
+{
+  "name": "The Cut Studio",
+  "short_name": "The Cut Studio",
+  "description": "Luxury barber and salon station rentals in Aubrey, Little Elm, and Seagoville, Texas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F3FF",
+  "theme_color": "#123FE5",
+  "icons": []
+}
