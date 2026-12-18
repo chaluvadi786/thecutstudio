@@ -1,4 +1,9 @@
 
+/* =========================================
+   THE CUT STUDIO - HOME HERO CONTENT
+   Typography: Roboto + Open Sans
+========================================= */
+
 .home-hero-content-section {
   position: relative;
   isolation: isolate;
@@ -18,6 +23,10 @@
     linear-gradient(120deg, #FFFFFF 0%, #F5F3FF 100%);
 }
 
+/* =========================================
+   MAIN HERO LAYOUT
+========================================= */
+
 .home-hero-content {
   position: relative;
   z-index: 2;
@@ -31,6 +40,10 @@
   max-width: 760px;
 }
 
+/* =========================================
+   HERO EYEBROW
+========================================= */
+
 .home-hero-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -41,17 +54,25 @@
   border-radius: 50px;
   background: #F1E6FF;
   color: var(--color-purple);
-  font-size: 11px;
+  font-family: var(--font-secondary);
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: 1.6px;
+  line-height: 1.5;
+  letter-spacing: 1.5px;
 }
 
+/* =========================================
+   HERO MAIN HEADING
+========================================= */
+
 .home-hero-content h1 {
-  margin-bottom: 25px;
-  font-size: clamp(42px, 5.5vw, 72px);
-  font-weight: 800;
+  margin: 0 0 25px;
+  color: var(--color-heading);
+  font-family: var(--font-primary);
+  font-size: clamp(46px, 5.5vw, 72px);
+  font-weight: 600;
   line-height: 1.12;
-  letter-spacing: -2.5px;
+  letter-spacing: 0.2px;
 }
 
 .home-hero-content h1 span {
@@ -60,12 +81,24 @@
   color: var(--color-primary);
 }
 
+/* =========================================
+   HERO DESCRIPTION
+========================================= */
+
 .hero-description {
   max-width: 690px;
+  margin: 0;
   color: var(--color-text);
+  font-family: var(--font-secondary);
   font-size: 16px;
+  font-weight: 400;
   line-height: 1.9;
+  letter-spacing: 0.05px;
 }
+
+/* =========================================
+   HERO ACTION BUTTONS
+========================================= */
 
 .home-hero-actions {
   display: flex;
@@ -84,8 +117,12 @@
   padding: 15px 23px;
   border: 2px solid var(--color-primary);
   border-radius: 10px;
-  font-size: 13px;
-  font-weight: 800;
+  font-family: var(--font-secondary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  text-decoration: none;
   transition: all 0.3s ease;
 }
 
@@ -111,6 +148,10 @@
   background: var(--color-blue-light);
   transform: translateY(-4px);
 }
+
+/* =========================================
+   HERO LOCATION STRIP
+========================================= */
 
 .hero-location-strip {
   display: flex;
@@ -141,15 +182,19 @@
 
 .hero-location-text span {
   color: var(--color-muted);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
+  font-family: var(--font-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 1.3px;
 }
 
 .hero-location-text strong {
   color: var(--color-heading);
-  font-size: 14px;
-  font-weight: 800;
+  font-family: var(--font-secondary);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
 }
 
 .hero-location-text i {
@@ -157,6 +202,10 @@
   color: var(--color-primary);
   font-style: normal;
 }
+
+/* =========================================
+   HERO SIDE DECORATION
+========================================= */
 
 .hero-side-decoration {
   position: relative;
@@ -177,25 +226,13 @@
   text-align: center;
 }
 
-.hero-side-circle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 112px;
-  height: 112px;
-  margin-bottom: 25px;
-  border: 1px solid rgba(245, 207, 85, 0.8);
-  border-radius: 50%;
-  background: linear-gradient(145deg, #123FE5, #7900E8);
-  color: #FFFFFF;
-  box-shadow: 0 12px 30px rgba(18, 63, 229, 0.22);
-}
-
 .hero-side-decoration > span {
   margin-bottom: 10px;
   color: var(--color-purple);
-  font-size: 11px;
+  font-family: var(--font-secondary);
+  font-size: 12px;
   font-weight: 800;
+  line-height: 1.5;
   letter-spacing: 2px;
 }
 
@@ -203,9 +240,44 @@
   max-width: 200px;
   color: var(--color-heading);
   font-family: var(--font-primary);
-  font-size: 23px;
+  font-size: 25px;
+  font-weight: 600;
   line-height: 1.35;
+  letter-spacing: 0.2px;
 }
+
+/* =========================================
+   HERO SIDE CIRCLE / IMAGE
+========================================= */
+
+.hero-side-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 230px;
+  height: 230px;
+  flex-shrink: 0;
+  margin-bottom: 25px;
+  overflow: hidden;
+  border: 3px solid #F5CF55;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #FFFFFF;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.hero-side-circle img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.35);
+}
+
+/* =========================================
+   DECORATIVE ELEMENTS
+========================================= */
 
 .hero-decoration {
   position: absolute;
@@ -231,7 +303,10 @@
   filter: blur(5px);
 }
 
-/* Tablet */
+/* =========================================
+   TABLET
+========================================= */
+
 @media (max-width: 900px) {
   .home-hero-content {
     grid-template-columns: 1fr;
@@ -257,47 +332,62 @@
   }
 
   .hero-side-decoration {
-    min-height: 230px;
+    min-height: 270px;
   }
 
   .hero-side-circle {
-    width: 85px;
-    height: 85px;
-    margin-bottom: 15px;
+    width: 190px;
+    height: 190px;
+    margin-bottom: 18px;
+  }
+
+  .hero-side-decoration > strong {
+    font-size: 23px;
   }
 }
 
-/* Mobile */
+/* =========================================
+   MOBILE
+========================================= */
+
 @media (max-width: 600px) {
   .home-hero-content-section {
-    padding: 65px 0;
+    padding: 55px 20px;
+  }
+
+  .home-hero-content {
+    gap: 32px;
   }
 
   .home-hero-content h1 {
     font-size: clamp(37px, 10vw, 48px);
-    letter-spacing: -1.5px;
+    line-height: 1.16;
+    letter-spacing: 0;
   }
 
   .home-hero-eyebrow {
-    font-size: 9px;
+    margin-bottom: 19px;
+    font-size: 10px;
     letter-spacing: 1px;
     padding: 9px 12px;
   }
 
   .hero-description {
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.85;
   }
 
   .home-hero-actions {
     flex-direction: column;
     align-items: stretch;
     gap: 12px;
+    margin-top: 25px;
   }
 
   .home-hero-btn {
     width: 100%;
     min-height: 54px;
+    font-size: 14px;
   }
 
   .hero-location-strip {
@@ -305,37 +395,83 @@
     padding-top: 20px;
   }
 
+  .hero-location-text span {
+    font-size: 10px;
+  }
+
+  .hero-location-text strong {
+    font-size: 13px;
+  }
+
+  .hero-side-decoration {
+    min-height: 240px;
+    padding: 25px 15px;
+  }
+
+  .hero-side-circle {
+    width: 175px;
+    height: 175px;
+    margin-bottom: 15px;
+  }
+
+  .hero-side-decoration > span {
+    font-size: 11px;
+  }
+
+  .hero-side-decoration > strong {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .home-hero-content-section {
+    padding: 45px 16px;
+  }
+
+  .home-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .home-hero-btn {
+    font-size: 13px;
+    padding: 13px 16px;
+  }
+
   .hero-location-text strong {
     font-size: 12px;
   }
 
-  .hero-side-decoration {
-    min-height: 210px;
+  .hero-side-circle {
+    width: 155px;
+    height: 155px;
   }
 
   .hero-side-decoration > strong {
-    font-size: 20px;
+    font-size: 19px;
   }
 }
 
-.hero-side-circle {
-  width: 230px;
-  height: 230px;
-  border-radius: 50%;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+/* =========================================
+   ACCESSIBILITY
+========================================= */
 
-  background: #ffffff;
-  border: 3px solid #F5CF55;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+.home-hero-content-section a:focus-visible {
+  outline: 3px solid #F5CF55;
+  outline-offset: 4px;
 }
 
-.hero-side-circle img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  transform: scale(1.35);
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-content-section *,
+  .home-hero-content-section *::before,
+  .home-hero-content-section *::after {
+    transition: none !important;
+  }
 }

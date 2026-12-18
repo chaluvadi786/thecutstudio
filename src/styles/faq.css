@@ -1,5 +1,7 @@
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+/* =========================================
+   THE CUT STUDIO — FAQ PAGE
+   Typography: Roboto + Open Sans
+========================================= */
 
 .faq-page {
   --faq-blue: #123fe5;
@@ -10,14 +12,22 @@
   --faq-body: #343b58;
   --faq-muted: #707895;
 
+  --faq-font-heading: var(--font-primary, 'Roboto'), sans-serif;
+  --faq-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
+
   width: 100%;
   background: #f5f3ff;
   color: var(--faq-body);
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--faq-font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
   overflow: hidden;
 }
 
-.faq-page * {
+.faq-page *,
+.faq-page *::before,
+.faq-page *::after {
   box-sizing: border-box;
 }
 
@@ -26,7 +36,9 @@
   margin: 0 auto;
 }
 
-/* PAGE SECTION */
+/* =========================================
+   PAGE SECTION
+========================================= */
 
 .faq-main-section {
   padding: 65px 0 80px;
@@ -36,7 +48,9 @@
     #f5f3ff;
 }
 
-/* PAGE HEADING */
+/* =========================================
+   PAGE HEADING
+========================================= */
 
 .faq-page-heading {
   position: relative;
@@ -66,31 +80,40 @@
 
 .faq-overline {
   color: #7900e8;
-  font-size: 11px;
+  font-family: var(--faq-font-body);
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: 1.7px;
+  letter-spacing: 1.8px;
+  line-height: 1.5;
 }
 
 .faq-heading-copy h1 {
   margin: 9px 0 8px;
-  color: #10266e;
-  font-size: clamp(32px, 4vw, 46px);
+  color: var(--faq-heading);
+  font-family: var(--faq-font-heading);
+  font-size: clamp(38px, 4.2vw, 50px);
   line-height: 1.15;
-  font-weight: 800;
+  font-weight: 600;
+  letter-spacing: .2px;
 }
 
 .faq-heading-copy h1 span {
-  color: #123fe5;
+  color: var(--faq-blue);
 }
 
 .faq-heading-copy p {
   max-width: 650px;
   margin: 0;
-  color: #707895;
-  font-size: 14px;
-  line-height: 1.8;
+  color: var(--faq-muted);
+  font-family: var(--faq-font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.85;
 }
 
+/* =========================================
+   HEADING DECORATION
+========================================= */
 
 .faq-heading-decoration {
   width: 220px;
@@ -127,8 +150,9 @@
   }
 }
 
-
-/* SECTION HEADING */
+/* =========================================
+   SECTION HEADING
+========================================= */
 
 .faq-topline {
   display: flex;
@@ -140,16 +164,20 @@
 
 .faq-topline-label {
   color: #7900e8;
-  font-size: 10px;
+  font-family: var(--faq-font-body);
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.6px;
+  letter-spacing: 1.7px;
 }
 
 .faq-topline h2 {
   margin: 6px 0 0;
-  color: #10266e;
-  font-size: 27px;
-  font-weight: 800;
+  color: var(--faq-heading);
+  font-family: var(--faq-font-heading);
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: .2px;
 }
 
 .faq-count {
@@ -157,13 +185,16 @@
   border: 1px solid #dfe3fa;
   border-radius: 30px;
   background: #fff;
-  color: #123fe5;
-  font-size: 10px;
+  color: var(--faq-blue);
+  font-family: var(--faq-font-body);
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
 }
 
-/* FAQ GRID */
+/* =========================================
+   FAQ GRID
+========================================= */
 
 .faq-grid {
   display: grid;
@@ -199,6 +230,10 @@
   background: linear-gradient(110deg, #fff 65%, #f2efff);
 }
 
+/* =========================================
+   FAQ QUESTIONS
+========================================= */
+
 .faq-card-question {
   width: 100%;
   padding: 21px 23px;
@@ -210,7 +245,7 @@
   text-align: left;
   cursor: pointer;
   position: relative;
-  font-family: inherit;
+  font-family: var(--faq-font-body);
 }
 
 .faq-card-top {
@@ -234,25 +269,30 @@
 
 .faq-card-number {
   color: #c8cde2;
-  font-family: 'Oswald', sans-serif;
-  font-size: 28px;
-  font-weight: 600;
+  font-family: var(--faq-font-heading);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
 }
 
 .faq-card-category {
   margin-bottom: 7px;
   color: #7900e8;
-  font-size: 9px;
+  font-family: var(--faq-font-body);
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: 1.4px;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
 }
 
 .faq-card-title {
   max-width: calc(100% - 45px);
-  color: #10266e;
-  font-size: 15px;
-  font-weight: 800;
+  color: var(--faq-heading);
+  font-family: var(--faq-font-body);
+  font-size: 16px;
+  font-weight: 700;
   line-height: 1.6;
+  letter-spacing: 0;
 }
 
 .faq-card-toggle {
@@ -280,18 +320,26 @@
   background: #f5cf55;
 }
 
-/* ANSWERS */
+/* =========================================
+   FAQ ANSWERS
+========================================= */
 
 .faq-card-answer {
   padding: 0 23px 23px;
-  color: #707895;
-  font-size: 13px;
+  color: var(--faq-muted);
+  font-family: var(--faq-font-body);
+  font-size: 14px;
+  font-weight: 400;
   line-height: 1.85;
   animation: faqOpen .25s ease;
 }
 
 .faq-card-answer p {
   margin: 0 0 12px;
+  font-family: var(--faq-font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.85;
 }
 
 .faq-card-answer p:last-child {
@@ -301,18 +349,25 @@
 .faq-card-answer ul {
   margin: 10px 0 0;
   padding-left: 19px;
+  font-family: var(--faq-font-body);
+  font-size: 14px;
+  line-height: 1.8;
 }
 
 .faq-card-answer li {
   padding-left: 4px;
   margin-bottom: 6px;
+  font-weight: 400;
+  line-height: 1.8;
 }
 
 .faq-card-answer li::marker {
   color: #7900e8;
 }
 
-/* FIRST QUESTION - TWO OPTIONS */
+/* =========================================
+   FIRST QUESTION - TWO OPTIONS
+========================================= */
 
 .faq-option-grid {
   display: grid;
@@ -339,25 +394,33 @@
   display: block;
   margin-bottom: 7px;
   color: #aab2d2;
-  font-family: 'Oswald', sans-serif;
-  font-size: 21px;
-  font-weight: 600;
+  font-family: var(--faq-font-heading);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
 }
 
 .faq-option-card h4 {
   margin: 0 0 8px;
-  color: #10266e;
-  font-size: 14px;
-  font-weight: 800;
+  color: var(--faq-heading);
+  font-family: var(--faq-font-heading);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
 }
 
 .faq-option-card p {
   margin: 0;
-  font-size: 12px;
-  line-height: 1.8;
+  color: var(--faq-muted);
+  font-family: var(--faq-font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.85;
 }
 
-/* BOTTOM */
+/* =========================================
+   BOTTOM NOTE
+========================================= */
 
 .faq-bottom-note {
   display: flex;
@@ -365,8 +428,11 @@
   justify-content: center;
   gap: 10px;
   margin-top: 35px;
-  color: #707895;
-  font-size: 12px;
+  color: var(--faq-muted);
+  font-family: var(--faq-font-body);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
 }
 
 .faq-bottom-note p {
@@ -378,12 +444,15 @@
   height: 32px;
   display: grid;
   place-items: center;
+  flex-shrink: 0;
   border-radius: 50%;
   background: #e8edff;
   color: #123fe5;
 }
 
-/* ANIMATION */
+/* =========================================
+   ANIMATION
+========================================= */
 
 @keyframes faqOpen {
   from {
@@ -397,11 +466,21 @@
   }
 }
 
-/* TABLET */
+/* =========================================
+   TABLET
+========================================= */
 
 @media (max-width: 850px) {
   .faq-heading-decoration {
     padding-right: 5px;
+  }
+
+  .faq-heading-copy h1 {
+    font-size: 38px;
+  }
+
+  .faq-topline h2 {
+    font-size: 28px;
   }
 
   .faq-grid {
@@ -411,9 +490,21 @@
   .faq-card-question {
     padding: 18px;
   }
+
+  .faq-card-title {
+    font-size: 15px;
+  }
+
+  .faq-card-answer,
+  .faq-card-answer p,
+  .faq-card-answer ul {
+    font-size: 13px;
+  }
 }
 
-/* MOBILE */
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 600px) {
   .faq-container {
@@ -442,15 +533,18 @@
   }
 
   .faq-heading-copy h1 {
-    font-size: 29px;
+    font-size: 32px;
+    line-height: 1.2;
   }
 
   .faq-heading-copy p {
-    font-size: 12px;
+    font-size: 13px;
+    line-height: 1.75;
   }
 
   .faq-overline {
-    font-size: 9px;
+    font-size: 10px;
+    letter-spacing: 1.4px;
   }
 
   .faq-heading-decoration {
@@ -462,12 +556,16 @@
   }
 
   .faq-topline h2 {
-    font-size: 23px;
+    font-size: 25px;
+  }
+
+  .faq-topline-label {
+    font-size: 10px;
   }
 
   .faq-count {
     padding: 7px 10px;
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .faq-grid {
@@ -484,11 +582,16 @@
   }
 
   .faq-card-title {
-    font-size: 13px;
+    font-size: 14px;
+    line-height: 1.6;
   }
 
   .faq-card-number {
-    font-size: 23px;
+    font-size: 25px;
+  }
+
+  .faq-card-category {
+    font-size: 9px;
   }
 
   .faq-card-toggle {
@@ -500,7 +603,14 @@
 
   .faq-card-answer {
     padding: 0 17px 18px;
-    font-size: 12px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .faq-card-answer p,
+  .faq-card-answer ul {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
   .faq-option-grid {
@@ -512,7 +622,63 @@
     padding: 15px;
   }
 
+  .faq-option-number {
+    font-size: 22px;
+  }
+
+  .faq-option-card h4 {
+    font-size: 19px;
+  }
+
+  .faq-option-card p {
+    font-size: 13px;
+  }
+
   .faq-bottom-note {
     margin-top: 25px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .faq-heading-copy h1 {
+    font-size: 29px;
+  }
+
+  .faq-topline h2 {
+    font-size: 23px;
+  }
+
+  .faq-card-title {
+    font-size: 13px;
+  }
+
+  .faq-card-answer,
+  .faq-card-answer p {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.faq-page button:focus-visible {
+  outline: 3px solid rgba(18, 63, 229, .35);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-page *,
+  .faq-page *::before,
+  .faq-page *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
   }
 }

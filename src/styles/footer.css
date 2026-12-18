@@ -1,10 +1,13 @@
-
 /* =========================================
    THE CUT STUDIO - PREMIUM FOOTER
    Charcoal | Purple | Gold
+   Typography: Roboto + Open Sans
 ========================================= */
 
 .site-footer {
+  --footer-font-heading: var(--font-primary, 'Roboto'), sans-serif;
+  --footer-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
+
   position: relative;
   overflow: hidden;
   padding: 75px 0 0;
@@ -21,6 +24,16 @@
       transparent 30%
     ),
     #17151D;
+  font-family: var(--footer-font-body);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.site-footer *,
+.site-footer *::before,
+.site-footer *::after {
+  box-sizing: border-box;
 }
 
 /* Decorative top line */
@@ -40,7 +53,9 @@
   );
 }
 
-/* Main footer layout */
+/* =========================================
+   MAIN FOOTER LAYOUT
+========================================= */
 
 .footer-main {
   position: relative;
@@ -68,18 +83,22 @@
 }
 
 .footer-brand p {
-  margin-bottom: 13px;
+  margin: 0 0 13px;
   color: #C7C1D0;
+  font-family: var(--footer-font-body);
   font-size: 14px;
   font-weight: 400;
-  line-height: 1.85;
+  line-height: 1.9;
+  letter-spacing: 0.1px;
 }
 
 .footer-brand p:first-of-type {
   color: #F5CF55;
+  font-family: var(--footer-font-body);
   font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.3px;
+  font-weight: 700;
+  line-height: 1.65;
+  letter-spacing: 0.2px;
 }
 
 /* =========================================
@@ -92,8 +111,10 @@
   margin: 7px 0 28px;
   padding-bottom: 12px;
   color: #F5CF55;
-  font-size: 17px;
-  font-weight: 800;
+  font-family: var(--footer-font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
   letter-spacing: 0.5px;
 }
 
@@ -130,9 +151,11 @@
   align-items: center;
   gap: 10px;
   color: #D4CFDB;
-  font-size: 13px;
+  font-family: var(--footer-font-body);
+  font-size: 14px;
   font-weight: 500;
-  line-height: 1.6;
+  line-height: 1.7;
+  letter-spacing: 0.1px;
   text-decoration: none;
   transition:
     color 0.25s ease,
@@ -175,7 +198,7 @@
   justify-content: center;
   gap: 10px;
   margin-top: 9px;
-  padding: 12px 17px;
+  padding: 13px 19px;
   border: 1px solid rgba(245, 207, 85, 0.6);
   border-radius: 8px;
   background: linear-gradient(
@@ -184,8 +207,11 @@
     #4E00A8
   );
   color: #FFFFFF !important;
-  font-size: 13px !important;
-  font-weight: 800 !important;
+  font-family: var(--footer-font-body);
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1.5;
+  letter-spacing: 0.2px;
   transition: all 0.3s ease !important;
 }
 
@@ -215,10 +241,11 @@
 .footer-bottom p {
   margin: 0;
   color: #AFA9B8;
-  font-size: 12px;
+  font-family: var(--footer-font-body);
+  font-size: 13px;
   font-weight: 500;
   line-height: 1.8;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.2px;
 }
 
 /* =========================================
@@ -234,6 +261,10 @@
   .footer-brand {
     grid-column: 1 / -1;
     max-width: 500px;
+  }
+
+  .footer-main h3 {
+    font-size: 21px;
   }
 }
 
@@ -261,8 +292,18 @@
     width: 195px;
   }
 
+  .footer-brand p {
+    font-size: 14px;
+  }
+
   .footer-main h3 {
-    font-size: 16px;
+    font-size: 20px;
+  }
+
+  .footer-links a,
+  .footer-locations a,
+  .footer-contact a {
+    font-size: 14px;
   }
 }
 
@@ -292,10 +333,16 @@
 
   .footer-brand p {
     font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .footer-brand p:first-of-type {
+    font-size: 15px;
   }
 
   .footer-main h3 {
-    margin-bottom: 20px;
+    margin: 5px 0 20px;
+    font-size: 20px;
   }
 
   .footer-links,
@@ -308,10 +355,12 @@
   .footer-locations a,
   .footer-contact a {
     font-size: 13px;
+    line-height: 1.7;
   }
 
   .footer-contact-link {
     margin-top: 5px;
+    font-size: 13px !important;
   }
 
   .footer-bottom {
@@ -319,7 +368,7 @@
   }
 
   .footer-bottom p {
-    font-size: 11px;
+    font-size: 12px;
   }
 }
 
@@ -337,13 +386,33 @@
   }
 
   .footer-main h3 {
-    font-size: 15px;
+    font-size: 19px;
+  }
+
+  .footer-brand p {
+    font-size: 12px;
+  }
+
+  .footer-links a,
+  .footer-locations a,
+  .footer-contact a {
+    font-size: 12px;
+  }
+
+  .footer-bottom p {
+    font-size: 11px;
   }
 }
 
 /* =========================================
    ACCESSIBILITY
 ========================================= */
+
+.site-footer a:focus-visible {
+  outline: 2px solid #F5CF55;
+  outline-offset: 4px;
+  border-radius: 3px;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .footer-links a,

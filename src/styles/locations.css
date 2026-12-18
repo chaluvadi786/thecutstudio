@@ -1,10 +1,19 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+/* Fonts are loaded globally: Roboto for headings and Open Sans for body text. */
+
+/* =========================================
+   LOCATIONS PAGE - GLOBAL
+========================================= */
 
 .locations-page {
+  --locations-font-heading: var(--font-primary, 'Roboto'), sans-serif;
+  --locations-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
+
   background: #f5f3ff;
   color: #343b58;
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--locations-font-body);
+  font-size: 15px;
+  font-weight: 400;
   overflow: hidden;
 }
 
@@ -12,6 +21,7 @@
   width: min(1180px, calc(100% - 48px));
   margin: 0 auto;
 }
+
 
 /* =========================
    IMAGE BANNER
@@ -34,6 +44,7 @@
   object-position: center;
 }
 
+
 /* =========================
    INTRODUCTION
 ========================= */
@@ -50,7 +61,8 @@
   align-items: center;
   gap: 8px;
   color: #7900e8;
-  font-size: 12px;
+  font-family: var(--locations-font-body);
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -60,29 +72,35 @@
 .locations-section-heading h2,
 .locations-choice-copy h2 {
   color: #10266e;
-  font-family: 'Oswald', sans-serif;
+  font-family: var(--locations-font-heading);
   font-weight: 600;
   line-height: 1.15;
+  letter-spacing: 0.3px;
 }
 
 .locations-intro h1 {
   margin: 17px 0 20px;
-  font-size: clamp(36px, 5vw, 52px);
+  font-size: clamp(38px, 5vw, 54px);
 }
 
 .locations-intro p {
   max-width: 790px;
   margin: 12px auto 0;
   color: #707895;
+  font-family: var(--locations-font-body);
   font-size: 15px;
+  font-weight: 400;
   line-height: 1.9;
+  letter-spacing: 0.1px;
 }
 
 .locations-intro .locations-intro-lead {
   color: #343b58;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
+  line-height: 1.7;
 }
+
 
 /* =========================
    NETWORK SECTION
@@ -103,15 +121,19 @@
 .locations-section-heading h2 {
   margin: 14px 0;
   font-size: clamp(34px, 4vw, 46px);
+  line-height: 1.2;
 }
 
 .locations-section-heading p {
   max-width: 600px;
   margin: 0 auto;
   color: #707895;
+  font-family: var(--locations-font-body);
   font-size: 15px;
-  line-height: 1.8;
+  font-weight: 400;
+  line-height: 1.85;
 }
+
 
 /* =========================
    LOCATION CARDS
@@ -159,6 +181,7 @@
   --card-light: #e4ffef;
 }
 
+
 /* CARD HEADER */
 
 .location-card-top {
@@ -186,10 +209,11 @@
 
 .location-card-number {
   color: var(--card-accent);
-  font-family: 'Oswald', sans-serif;
+  font-family: var(--locations-font-heading);
   font-size: 64px;
   font-weight: 600;
   line-height: 1;
+  letter-spacing: 0.5px;
 }
 
 .location-card-tag {
@@ -197,9 +221,11 @@
   top: 31px;
   right: 65px;
   color: var(--card-accent);
+  font-family: var(--locations-font-body);
   font-size: 9px;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
 }
 
 .location-card-pin {
@@ -208,6 +234,7 @@
   bottom: 23px;
   color: var(--card-accent);
 }
+
 
 /* CARD CONTENT */
 
@@ -220,19 +247,21 @@
 
 .location-corridor {
   color: var(--card-accent);
+  font-family: var(--locations-font-body);
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: 1.4px;
   text-transform: uppercase;
 }
 
 .location-card-content h3 {
   margin: 8px 0 13px;
   color: #10266e;
-  font-family: 'Oswald', sans-serif;
-  font-size: 35px;
+  font-family: var(--locations-font-heading);
+  font-size: 36px;
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.12;
+  letter-spacing: 0.2px;
 }
 
 .location-address {
@@ -241,8 +270,10 @@
   gap: 9px;
   margin: 0 0 18px;
   color: #707895;
+  font-family: var(--locations-font-body);
   font-size: 12px;
-  line-height: 1.6;
+  font-weight: 500;
+  line-height: 1.7;
 }
 
 .location-address svg {
@@ -255,9 +286,12 @@
   min-height: 78px;
   margin: 0;
   color: #525b77;
+  font-family: var(--locations-font-body);
   font-size: 13px;
-  line-height: 1.8;
+  font-weight: 400;
+  line-height: 1.85;
 }
+
 
 /* HIGHLIGHTS */
 
@@ -276,13 +310,16 @@
   border-radius: 8px;
   background: var(--card-light);
   color: var(--card-accent);
+  font-family: var(--locations-font-body);
   font-size: 11px;
   font-weight: 700;
+  line-height: 1.5;
 }
 
 .location-highlights svg {
   flex-shrink: 0;
 }
+
 
 /* ADDITIONAL DETAILS */
 
@@ -291,9 +328,12 @@
   padding: 15px 0;
   border-top: 1px solid #ecebf3;
   color: #707895;
+  font-family: var(--locations-font-body);
   font-size: 12px;
+  font-weight: 400;
   line-height: 1.8;
 }
+
 
 /* CARD BUTTON */
 
@@ -307,8 +347,10 @@
   border-radius: 9px;
   background: var(--card-accent);
   color: #fff;
+  font-family: var(--locations-font-body);
   font-size: 12px;
   font-weight: 800;
+  letter-spacing: 0.2px;
   text-decoration: none;
   transition: background 0.25s ease, transform 0.25s ease;
 }
@@ -321,6 +363,7 @@
 .location-card-link svg {
   flex-shrink: 0;
 }
+
 
 /* =========================
    FINAL CTA
@@ -355,15 +398,18 @@
 
 .locations-choice-copy h2 {
   margin: 9px 0;
-  font-size: 34px;
+  font-size: 36px;
+  line-height: 1.2;
 }
 
 .locations-choice-copy p {
   max-width: 650px;
   margin: 0;
   color: #707895;
+  font-family: var(--locations-font-body);
   font-size: 14px;
-  line-height: 1.8;
+  font-weight: 400;
+  line-height: 1.85;
 }
 
 .locations-choice-button {
@@ -375,8 +421,10 @@
   border-radius: 9px;
   background: #123fe5;
   color: #fff;
+  font-family: var(--locations-font-body);
   font-size: 13px;
   font-weight: 800;
+  letter-spacing: 0.2px;
   text-decoration: none;
   white-space: nowrap;
   transition: background 0.25s ease, transform 0.25s ease;
@@ -386,6 +434,7 @@
   background: #0929a8;
   transform: translateY(-3px);
 }
+
 
 /* =========================
    TABLET
@@ -413,6 +462,7 @@
   }
 }
 
+
 /* =========================
    MOBILE
 ========================= */
@@ -434,16 +484,24 @@
     padding-bottom: 55px;
   }
 
+  .locations-section-label {
+    font-size: 10px;
+    letter-spacing: 1.6px;
+  }
+
   .locations-intro h1 {
     font-size: 36px;
+    line-height: 1.15;
   }
 
   .locations-intro p {
     font-size: 13px;
+    line-height: 1.8;
   }
 
   .locations-intro .locations-intro-lead {
-    font-size: 16px;
+    font-size: 15px;
+    line-height: 1.7;
   }
 
   .locations-network-section {
@@ -456,6 +514,12 @@
 
   .locations-section-heading h2 {
     font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .locations-section-heading p {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
   .locations-grid {
@@ -473,6 +537,10 @@
 
   .location-card-content {
     padding: 23px 20px;
+  }
+
+  .location-card-content h3 {
+    font-size: 33px;
   }
 
   .location-description {
@@ -508,6 +576,7 @@
 
   .locations-choice-copy p {
     font-size: 13px;
+    line-height: 1.8;
   }
 
   .locations-choice-links {
@@ -517,10 +586,14 @@
   .locations-choice-button {
     width: 100%;
     padding: 15px;
+    font-size: 12px;
   }
 }
 
-/* SMALL MOBILE */
+
+/* =========================
+   SMALL MOBILE
+========================= */
 
 @media (max-width: 380px) {
   .location-card-number {
@@ -534,5 +607,17 @@
 
   .location-card-content h3 {
     font-size: 31px;
+  }
+
+  .locations-intro h1 {
+    font-size: 32px;
+  }
+
+  .locations-section-heading h2 {
+    font-size: 30px;
+  }
+
+  .locations-choice-copy h2 {
+    font-size: 25px;
   }
 }

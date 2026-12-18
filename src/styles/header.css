@@ -1,6 +1,7 @@
 
 /* =========================================
    THE CUT STUDIO - PREMIUM HEADER
+   Typography: Roboto + Open Sans
    Cobalt Blue | Gold | White
 ========================================= */
 
@@ -17,9 +18,7 @@
   box-shadow: 0 5px 22px rgba(9, 41, 168, 0.17);
 }
 
-/* =========================================
-   MAIN HEADER CONTAINER
-========================================= */
+/* MAIN HEADER CONTAINER */
 
 .header-container {
   width: 100%;
@@ -34,9 +33,7 @@
   gap: 30px;
 }
 
-/* =========================================
-   LOGO
-========================================= */
+/* LOGO */
 
 .brand-logo {
   display: flex;
@@ -54,9 +51,7 @@
   object-position: left center;
 }
 
-/* =========================================
-   RIGHT HEADER AREA
-========================================= */
+/* RIGHT HEADER AREA */
 
 .header-right {
   display: flex;
@@ -68,9 +63,7 @@
   min-width: 0;
 }
 
-/* =========================================
-   CONTACT BAR
-========================================= */
+/* CONTACT BAR */
 
 .header-top {
   display: flex;
@@ -88,13 +81,13 @@
   gap: 8px;
 
   color: #FFFFFF;
-  font-size: 12px;
+  font-family: var(--font-secondary);
+  font-size: 14px;
   font-weight: 600;
-  font-family: 'DM Sans', sans-serif;
   text-decoration: none;
   white-space: nowrap;
 
-  transition: color 0.25s ease;
+  transition: var(--transition);
 }
 
 .top-contact svg {
@@ -112,9 +105,7 @@
   background: rgba(255, 255, 255, 0.4);
 }
 
-/* =========================================
-   NAVIGATION
-========================================= */
+/* NAVIGATION */
 
 .header-main {
   display: flex;
@@ -127,12 +118,10 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 18px;
+  gap: 20px;
 }
 
-/* =========================================
-   NAVIGATION LINKS
-========================================= */
+/* NAVIGATION LINKS */
 
 .nav-link {
   position: relative;
@@ -145,13 +134,13 @@
   min-height: 38px;
   color: #FFFFFF;
 
-  font-family: 'DM Sans', sans-serif;
-  font-size: 12px;
+  font-family: var(--font-secondary);
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
 
-  transition: color 0.25s ease;
+  transition: var(--transition);
 }
 
 .nav-link svg {
@@ -188,9 +177,7 @@
   width: 100%;
 }
 
-/* =========================================
-   LOCATIONS DROPDOWN
-========================================= */
+/* LOCATIONS DROPDOWN */
 
 .nav-dropdown {
   position: relative;
@@ -221,7 +208,7 @@
   color: #FFFFFF;
 
   cursor: pointer;
-  transition: color 0.25s ease;
+  transition: var(--transition);
 }
 
 .dropdown-arrow:hover {
@@ -236,9 +223,7 @@
   transform: rotate(180deg);
 }
 
-/* =========================================
-   DROPDOWN MENU
-========================================= */
+/* DROPDOWN MENU */
 
 .dropdown-menu {
   position: absolute;
@@ -248,7 +233,7 @@
   display: flex;
   flex-direction: column;
 
-  width: 205px;
+  width: 215px;
   padding: 9px;
 
   border: 1px solid rgba(18, 63, 229, 0.1);
@@ -282,12 +267,12 @@
   border-radius: 7px;
 
   color: #10266E;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
+  font-family: var(--font-secondary);
+  font-size: 15px;
+  font-weight: 600;
   text-decoration: none;
 
-  transition: all 0.2s ease;
+  transition: var(--transition);
 }
 
 .dropdown-item svg {
@@ -305,9 +290,7 @@
   padding-left: 18px;
 }
 
-/* =========================================
-   BOOK A TOUR BUTTON
-========================================= */
+/* BOOK A TOUR BUTTON */
 
 .nav-cta {
   display: inline-flex;
@@ -315,8 +298,8 @@
   justify-content: center;
   gap: 9px;
 
-  min-height: 41px;
-  padding: 0 18px;
+  min-height: 44px;
+  padding: 0 21px;
 
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 30px;
@@ -329,15 +312,15 @@
 
   color: #0929A8;
 
-  font-family: 'DM Sans', sans-serif;
-  font-size: 12px;
-  font-weight: 800;
+  font-family: var(--font-secondary);
+  font-size: 14px;
+  font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
 
   box-shadow: 0 5px 14px rgba(0, 0, 0, 0.12);
 
-  transition: all 0.25s ease;
+  transition: var(--transition);
 }
 
 .nav-cta svg {
@@ -351,9 +334,7 @@
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-/* =========================================
-   MOBILE MENU BUTTON
-========================================= */
+/* MOBILE MENU BUTTON */
 
 .mobile-menu-toggle {
   display: none;
@@ -370,7 +351,7 @@
   color: #FFFFFF;
 
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: var(--transition);
 }
 
 .mobile-menu-toggle:hover {
@@ -378,9 +359,7 @@
   color: #0929A8;
 }
 
-/* =========================================
-   LAPTOP RESPONSIVE
-========================================= */
+/* LAPTOP RESPONSIVE */
 
 @media (max-width: 1200px) {
   .header-container {
@@ -397,19 +376,17 @@
   }
 
   .nav-link {
-    font-size: 11px;
+    font-size: 13px;
     gap: 5px;
   }
 
   .nav-cta {
     padding: 0 13px;
-    font-size: 11px;
+    font-size: 13px;
   }
 }
 
-/* =========================================
-   TABLET AND MOBILE NAVIGATION
-========================================= */
+/* TABLET AND MOBILE NAVIGATION */
 
 @media (max-width: 950px) {
   .header-container {
@@ -443,7 +420,7 @@
   }
 
   .top-contact {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .header-main {
@@ -481,7 +458,7 @@
     justify-content: flex-start;
     width: 100%;
     min-height: 43px;
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .nav-link::after {
@@ -522,13 +499,11 @@
     align-self: flex-start;
     margin-top: 10px;
     min-height: 42px;
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 
-/* =========================================
-   MOBILE CONTACT DETAILS
-========================================= */
+/* MOBILE CONTACT DETAILS */
 
 @media (max-width: 550px) {
   .header-container {
@@ -576,7 +551,7 @@
   }
 
   .top-contact {
-    font-size: 10px;
+    font-size: 11px;
     gap: 5px;
   }
 
@@ -594,9 +569,7 @@
   }
 }
 
-/* =========================================
-   SMALL MOBILE
-========================================= */
+/* SMALL MOBILE */
 
 @media (max-width: 380px) {
   .header-container {
@@ -618,13 +591,11 @@
   }
 
   .top-contact {
-    font-size: 9px;
+    font-size: 11px;
   }
 }
 
-/* =========================================
-   ACCESSIBILITY
-========================================= */
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
   *,

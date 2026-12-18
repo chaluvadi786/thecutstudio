@@ -1,7 +1,10 @@
 
 /* =========================================
    THE CUT STUDIO - SCROLL TO TOP
+   Typography: Roboto + Open Sans
 ========================================= */
+
+/* Main Button */
 
 .scroll-to-top {
   position: fixed;
@@ -27,6 +30,10 @@
 
   color: #FFFFFF;
 
+  font-family: var(--font-secondary, 'Open Sans'), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
   cursor: pointer;
 
   box-shadow:
@@ -47,16 +54,17 @@
     box-shadow 0.3s ease;
 }
 
-/* Visible state */
+/* Visible State */
 
 .scroll-to-top.show {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
+
   transform: translateY(0) scale(1);
 }
 
-/* Hover effect */
+/* Hover Effect */
 
 .scroll-to-top:hover {
   background: #F5CF55;
@@ -72,6 +80,11 @@
 /* Icon */
 
 .scroll-to-top svg {
+  width: 22px;
+  height: 22px;
+
+  stroke-width: 2.5;
+
   transition: transform 0.3s ease;
 }
 
@@ -79,7 +92,14 @@
   transform: translateY(-3px);
 }
 
-/* Keyboard focus */
+/* Optional Text Inside Button */
+
+.scroll-to-top span {
+  font-family: var(--font-secondary, 'Open Sans'), sans-serif;
+  font-weight: 600;
+}
+
+/* Keyboard Focus */
 
 .scroll-to-top:focus-visible {
   outline: 3px solid #F5CF55;
@@ -92,8 +112,14 @@
   .scroll-to-top {
     right: 20px;
     bottom: 22px;
+
     width: 48px;
     height: 48px;
+  }
+
+  .scroll-to-top svg {
+    width: 21px;
+    height: 21px;
   }
 }
 
@@ -103,6 +129,7 @@
   .scroll-to-top {
     right: 16px;
     bottom: 18px;
+
     width: 45px;
     height: 45px;
   }
@@ -113,7 +140,7 @@
   }
 }
 
-/* Reduced motion */
+/* Reduced Motion */
 
 @media (prefers-reduced-motion: reduce) {
   .scroll-to-top,

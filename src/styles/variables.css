@@ -1,42 +1,141 @@
 
 :root {
-  /* Primary Brand Colours */
+  /* =================================
+     PRIMARY BRAND COLOURS
+  ================================= */
+
   --color-primary: #123FE5;
   --color-primary-dark: #0929A8;
   --color-primary-light: #3975FF;
 
-  /* Brand Highlights */
+  /* =================================
+     BRAND HIGHLIGHTS
+  ================================= */
+
   --color-gold: #F5CF55;
   --color-purple: #7900E8;
   --color-green: #00C957;
   --color-orange: #F4A340;
 
-  /* Background Colours */
+  /* =================================
+     BACKGROUND COLOURS
+  ================================= */
+
   --color-background: #F5F3FF;
   --color-surface: #FFFFFF;
   --color-blue-light: #E7F0FF;
   --color-purple-light: #F1E6FF;
   --color-green-light: #E4FFEF;
 
-  /* Text Colours */
+  /* =================================
+     TEXT COLOURS
+  ================================= */
+
   --color-heading: #10266E;
   --color-text: #343B58;
   --color-muted: #707895;
+  --color-white: #FFFFFF;
 
-  --font-primary: 'Oswald', sans-serif;
-  --font-secondary: 'DM Sans', sans-serif;
+  /* =================================
+     TYPOGRAPHY
+     Roboto + Open Sans
+  ================================= */
 
-  /* Layout */
+  /* Headings */
+  --font-primary: 'Roboto', sans-serif;
+
+  /* Body, paragraphs, buttons and general text */
+  --font-secondary: 'Open Sans', sans-serif;
+
+  /* Font Sizes */
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 30px;
+  --font-size-3xl: 36px;
+  --font-size-4xl: 48px;
+  --font-size-hero: 58px;
+
+  /* Font Weights */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* =================================
+     LAYOUT
+  ================================= */
+
   --container-width: 1280px;
   --section-spacing: 90px;
+  --header-height: 85px;
 
-  /* UI */
+  /* =================================
+     BORDER RADIUS
+  ================================= */
+
   --radius-small: 8px;
   --radius-medium: 16px;
   --radius-large: 28px;
+  --radius-pill: 50px;
+
+  /* =================================
+     SHADOWS
+  ================================= */
 
   --shadow-card: 0 10px 35px rgba(18, 63, 229, 0.09);
   --shadow-button: 0 6px 20px rgba(18, 63, 229, 0.2);
+  --shadow-hover: 0 15px 40px rgba(18, 63, 229, 0.15);
+
+  /* =================================
+     TRANSITIONS
+  ================================= */
 
   --transition: all 0.3s ease;
+
+  /* =================================
+     Z-INDEX
+  ================================= */
+
+  --z-dropdown: 100;
+  --z-sticky: 500;
+  --z-header: 1000;
+  --z-modal: 2000;
+}
+
+/* =================================
+   TABLET RESPONSIVE VARIABLES
+================================= */
+
+@media (max-width: 1024px) {
+  :root {
+    --section-spacing: 70px;
+    --font-size-hero: 46px;
+    --container-width: 960px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE VARIABLES
+================================= */
+
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 55px;
+    --font-size-hero: 36px;
+    --header-height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-spacing: 45px;
+    --font-size-hero: 32px;
+  }
 }

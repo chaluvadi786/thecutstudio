@@ -1,7 +1,16 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+/* =================================
+   GOOGLE FONTS
+   Typography: Roboto + Open Sans
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;600;700;800;900&display=swap');
 
 @import './variables.css';
+
+/* =================================
+   GLOBAL RESET
+================================= */
 
 * {
   margin: 0;
@@ -9,55 +18,272 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+/* =================================
+   GLOBAL TYPOGRAPHY
+================================= */
 
 body {
   font-family: var(--font-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
   background: var(--color-background);
   color: var(--color-text);
   line-height: 1.6;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
+/* =================================
+   HEADINGS - ROBOTO
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-primary);
   color: var(--color-heading);
+  font-weight: var(--font-weight-semibold);
   line-height: 1.2;
+  margin: 0 0 20px;
 }
+
+/* =================================
+   PARAGRAPHS - OPEN SANS
+================================= */
+
+p {
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+span {
+  font-family: inherit;
+}
+
+small {
+  font-size: var(--font-size-sm);
+  color: var(--color-muted);
+}
+
+strong,
+b {
+  font-weight: var(--font-weight-bold);
+}
+
+/* =================================
+   LINKS
+================================= */
 
 a {
+  font-family: inherit;
   text-decoration: none;
   color: inherit;
+  transition: var(--transition);
 }
 
+/* =================================
+   BUTTONS - OPEN SANS
+================================= */
+
 button {
-  font-family: inherit;
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
   border: none;
+  outline: none;
+  transition: var(--transition);
 }
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* =================================
+   FORM ELEMENTS
+================================= */
+
+input,
+textarea,
+select {
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* =================================
+   COMMON TYPOGRAPHY
+================================= */
+
+h1 { font-size: var(--font-size-4xl); }
+h2 { font-size: var(--font-size-3xl); }
+h3 { font-size: var(--font-size-2xl); }
+h4 { font-size: var(--font-size-xl); }
+h5 { font-size: var(--font-size-lg); }
+h6 { font-size: var(--font-size-md); }
+
+/* =================================
+   IMAGES AND MEDIA
+================================= */
 
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
+
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* =================================
+   CONTAINER
+================================= */
 
 .container {
   width: min(92%, var(--container-width));
   margin-inline: auto;
 }
 
+/* =================================
+   SECTION SPACING
+================================= */
+
 .section {
   padding: var(--section-spacing) 0;
 }
 
+/* =================================
+   COMMON TEXT UTILITIES
+================================= */
+
+.text-primary { color: var(--color-primary); }
+.text-gold { color: var(--color-gold); }
+.text-purple { color: var(--color-purple); }
+.text-green { color: var(--color-green); }
+.text-orange { color: var(--color-orange); }
+.text-muted { color: var(--color-muted); }
+.text-white { color: var(--color-white); }
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-uppercase { text-transform: uppercase; }
+.text-capitalize { text-transform: capitalize; }
+
+/* =================================
+   COMMON BACKGROUND UTILITIES
+================================= */
+
+.bg-primary { background: var(--color-primary); }
+.bg-primary-dark { background: var(--color-primary-dark); }
+.bg-white { background: var(--color-surface); }
+.bg-blue-light { background: var(--color-blue-light); }
+.bg-purple-light { background: var(--color-purple-light); }
+.bg-green-light { background: var(--color-green-light); }
+
+/* =================================
+   COMMON BUTTON UTILITIES
+================================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-button);
+}
+
+.btn-primary:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  background: var(--color-gold);
+  color: var(--color-heading);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+}
+
+/* =================================
+   COMMON CARD UTILITIES
+================================= */
+
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* =================================
+   RESPONSIVE TYPOGRAPHY
+================================= */
+
+@media (max-width: 1024px) {
+  h1 { font-size: 42px; }
+  h2 { font-size: 34px; }
+  h3 { font-size: 28px; }
+}
+
 @media (max-width: 768px) {
-  :root {
-    --section-spacing: 55px;
+  .container { width: 90%; }
+
+  h1 { font-size: 34px; }
+  h2 { font-size: 28px; }
+  h3 { font-size: 23px; }
+  h4 { font-size: 19px; }
+
+  p { font-size: 15px; }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 30px; }
+  h2 { font-size: 25px; }
+  h3 { font-size: 21px; }
+
+  .section {
+    padding: 45px 0;
   }
 
-  .container {
-    width: 90%;
+  .btn {
+    padding: 11px 22px;
   }
 }

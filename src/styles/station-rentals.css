@@ -1,11 +1,14 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+/* Fonts are loaded globally: Roboto for headings and Open Sans for body text. */
 
 /* =========================================
    GLOBAL PAGE STYLES
 ========================================= */
 
 .station-rentals-page {
+  --sr-font-heading: var(--font-primary, 'Roboto'), sans-serif;
+  --sr-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
+
   --sr-navy: #081c50;
   --sr-blue: #164bd5;
   --sr-purple: #6c12c9;
@@ -18,7 +21,9 @@
   overflow: hidden;
   background: #ffffff;
   color: var(--sr-ink);
-  font-family: 'DM Sans', sans-serif;
+  font-family: var(--sr-font-body);
+  font-size: 15px;
+  font-weight: 400;
 }
 
 .station-rentals-page *,
@@ -30,13 +35,16 @@
 .station-rentals-page h1,
 .station-rentals-page h2,
 .station-rentals-page h3 {
-  font-family: 'Oswald', sans-serif;
+  font-family: var(--sr-font-heading);
+  font-weight: 600;
   margin: 0;
-  line-height: 1.15;
+  line-height: 1.2;
+  letter-spacing: 0.2px;
 }
 
 .station-rentals-page p {
-  line-height: 1.55;
+  font-family: var(--sr-font-body);
+  line-height: 1.8;
 }
 
 .station-rentals-page em {
@@ -48,6 +56,7 @@
   width: min(1200px, calc(100% - 64px));
   margin-inline: auto;
 }
+
 
 /* =========================================
    HERO IMAGE
@@ -68,6 +77,7 @@
   object-fit: contain;
   object-position: center;
 }
+
 
 /* =========================================
    INTRODUCTION SECTION
@@ -101,8 +111,11 @@
 }
 
 .sr-copy-block p {
+  font-family: var(--sr-font-body);
   font-size: 14px;
+  font-weight: 400;
   color: var(--sr-body);
+  line-height: 1.85;
   margin: 13px 0 0;
 }
 
@@ -124,10 +137,11 @@
 }
 
 .sr-heading-row h2 {
-  font-family: 'DM Sans', sans-serif;
-  font-size: clamp(27px, 3.1vw, 37px);
-  font-weight: 800;
-  line-height: 1.12;
+  font-family: var(--sr-font-heading);
+  font-size: clamp(29px, 3.1vw, 40px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: 0.2px;
 }
 
 .sr-gold-rule {
@@ -138,6 +152,7 @@
   margin-top: 13px;
   border-radius: 5px;
 }
+
 
 /* =========================================
    RENTAL OPTIONS SECTION
@@ -166,23 +181,30 @@
   border-radius: 30px;
   background: #fff0be;
   color: var(--sr-ink);
-  font-size: 13px;
+  font-family: var(--sr-font-body);
+  font-size: 12px;
   font-weight: 800;
+  letter-spacing: 0.8px;
 }
 
 .sr-section-heading h2 {
-  font-family: 'DM Sans', sans-serif;
-  font-weight: 800;
-  font-size: clamp(27px, 3.4vw, 39px);
+  font-family: var(--sr-font-heading);
+  font-weight: 600;
+  font-size: clamp(30px, 3.4vw, 42px);
   margin: 14px 0 8px;
   line-height: 1.2;
+  letter-spacing: 0.2px;
 }
 
 .sr-section-heading p {
   margin: 0;
   color: var(--sr-body);
+  font-family: var(--sr-font-body);
   font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
 }
+
 
 /* RENTAL CARDS */
 
@@ -211,9 +233,9 @@
 }
 
 .sr-number {
-  font-family: 'Oswald', sans-serif;
+  font-family: var(--sr-font-heading);
   font-size: 48px;
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   color: #ffffff;
   width: 84px;
@@ -250,11 +272,14 @@
 
 .sr-card-top small {
   display: block;
-  font-size: 12px;
-  font-style: italic;
+  font-family: var(--sr-font-body);
+  font-size: 11px;
+  font-style: normal;
   font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   color: var(--sr-blue);
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 
 .sr-purple-card .sr-card-top small {
@@ -262,10 +287,11 @@
 }
 
 .sr-card-top h3 {
-  font-family: 'DM Sans', sans-serif;
-  font-size: clamp(19px, 2vw, 23px);
-  font-weight: 800;
+  font-family: var(--sr-font-heading);
+  font-size: clamp(21px, 2vw, 25px);
+  font-weight: 600;
   line-height: 1.2;
+  letter-spacing: 0.2px;
 }
 
 .sr-card-icon {
@@ -285,12 +311,15 @@
 }
 
 .sr-card-description {
+  font-family: var(--sr-font-body);
   font-size: 13px;
-  line-height: 1.5;
+  font-weight: 400;
+  line-height: 1.75;
   color: var(--sr-body);
   margin: 13px 0 17px 95px;
   min-height: 39px;
 }
+
 
 /* BENEFIT LIST */
 
@@ -305,8 +334,10 @@
 
 .sr-benefits li {
   min-width: 0;
+  font-family: var(--sr-font-body);
   font-size: 12.5px;
-  line-height: 1.4;
+  font-weight: 600;
+  line-height: 1.55;
   display: flex;
   align-items: flex-start;
   gap: 9px;
@@ -329,18 +360,21 @@
   color: #6815bd;
 }
 
+
 /* CARD FOOTER STRIPS */
 
 .sr-card-footer {
   border-radius: 12px;
   color: #ffffff;
   text-align: center;
-  font-size: 17px;
+  font-family: var(--sr-font-body);
+  font-size: 15px;
   font-weight: 800;
-  font-style: italic;
+  letter-spacing: 0.3px;
   padding: 10px;
   margin-top: 18px;
 }
+
 
 /* =========================================
    WORKING ARRANGEMENT SECTION
@@ -355,6 +389,7 @@
   height: 245px;
   object-position: center;
 }
+
 
 /* =========================================
    PROFESSIONAL CATEGORIES
@@ -380,10 +415,13 @@
   border-left: 1px solid #b8b3d1;
   padding-left: 28px;
   margin: 0;
+  font-family: var(--sr-font-body);
   font-size: 13.5px;
+  font-weight: 400;
   color: var(--sr-body);
-  line-height: 1.6;
+  line-height: 1.8;
 }
+
 
 /* PROFESSIONAL GRID */
 
@@ -419,9 +457,12 @@
 }
 
 .sr-profession b {
+  font-family: var(--sr-font-body);
   font-size: 12.5px;
+  font-weight: 700;
   text-align: center;
 }
+
 
 /* =========================================
    APPLICATION CTA
@@ -451,6 +492,7 @@
   box-shadow: 0 12px 28px rgba(10, 26, 75, 0.15);
 }
 
+
 /* CTA ICON */
 
 .sr-cta-icon-wrap {
@@ -463,6 +505,7 @@
   padding-right: 22px;
 }
 
+
 /* CTA TEXT */
 
 .sr-cta-copy {
@@ -471,19 +514,23 @@
 
 .sr-cta-copy h2 {
   color: #ffffff !important;
-  font-family: 'DM Sans', sans-serif;
-  font-size: clamp(21px, 2.3vw, 30px);
-  font-weight: 800;
+  font-family: var(--sr-font-heading);
+  font-size: clamp(24px, 2.3vw, 32px);
+  font-weight: 600;
   line-height: 1.25;
+  letter-spacing: 0.2px;
   margin: 0 0 9px;
 }
 
 .sr-cta-copy p {
   color: #ffffff !important;
-  font-size: 15px;
-  line-height: 1.5;
+  font-family: var(--sr-font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
   margin: 0;
 }
+
 
 /* CTA BUTTON */
 
@@ -503,8 +550,10 @@
   );
 
   color: #101a3d !important;
-  font-size: 16px;
+  font-family: var(--sr-font-body);
+  font-size: 14px;
   font-weight: 800;
+  letter-spacing: 0.2px;
   text-decoration: none;
   white-space: nowrap;
 
@@ -518,6 +567,7 @@
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
 }
 
+
 /* =========================================
    EXISTING FOOTER SPACING
    Footer design comes from Footer.jsx
@@ -526,6 +576,7 @@
 .station-rentals-page > footer {
   margin-top: 48px;
 }
+
 
 /* =========================================
    TABLET RESPONSIVENESS
@@ -605,6 +656,7 @@
   }
 }
 
+
 /* =========================================
    MOBILE RESPONSIVENESS
 ========================================= */
@@ -656,6 +708,7 @@
 
   .sr-copy-block p {
     font-size: 13px;
+    line-height: 1.8;
   }
 
   /* RENTAL OPTIONS */
@@ -669,12 +722,12 @@
   }
 
   .sr-section-heading h2 {
-    font-size: 27px;
+    font-size: 28px;
   }
 
   .sr-section-heading p {
     font-size: 13px;
-    line-height: 1.6;
+    line-height: 1.7;
   }
 
   .sr-eyebrow {
@@ -742,7 +795,7 @@
   }
 
   .sr-card-footer {
-    font-size: 15px;
+    font-size: 14px;
     padding: 10px;
   }
 
@@ -811,7 +864,7 @@
   }
 
   .sr-cta-copy h2 {
-    font-size: 22px;
+    font-size: 23px;
     line-height: 1.3;
   }
 
@@ -823,7 +876,7 @@
     grid-column: 1;
     width: 100%;
     min-height: 54px;
-    font-size: 14px;
+    font-size: 13px;
     white-space: normal;
   }
 
@@ -833,6 +886,7 @@
     margin-top: 32px;
   }
 }
+
 
 /* =========================================
    SMALL MOBILE DEVICES
