@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 
 import Footer from '../components/Footer';
-import locationsBanner from '../assets/locations-banner.png';
+import logo from '../assets/logocircle.png';
 import '../styles/locations.css';
 import SEO from '../components/SEO';
 
@@ -22,9 +22,9 @@ const locations = [
     corridor: 'Hwy 377 Corridor',
     address: '501 Pine Ridge St #300, Aubrey, TX 76227',
     description:
-      'A 1,500-square-foot studio with 15 stations and 34 parking spaces, positioned near local schools and residential communities.',
+      'A 1,500-square-foot studio with 15 stations and 34 parking spaces, positioned near local schools and residential communities',
     additional:
-      'Walking distance to Aubrey High School and HL Brockett Elementary, with approximately 1,600 captive school traffic and minutes from 5,000+ surrounding homes.',
+      'Walking distance to Aubrey High School and HL Brockett Elementary, with approximately 1,600 captive school traffic and minutes from 5,000+ surrounding homes',
     highlights: [
       { icon: Building2, text: '1,500 SF' },
       { icon: Armchair, text: '15 Stations' },
@@ -39,9 +39,9 @@ const locations = [
     corridor: 'Eldorado Parkway',
     address: '1000 W Eldorado Pkwy #300, Little Elm, TX 75068',
     description:
-      'A studio positioned along an established commercial corridor serving Little Elm, Frisco and surrounding communities.',
+      'A studio positioned along an established commercial corridor serving Little Elm, Frisco and surrounding communities',
     additional:
-      'Located along a high-traffic retail corridor serving rapidly growing Little Elm and Frisco neighborhoods.',
+      'Located along a high-traffic retail corridor serving rapidly growing Little Elm and Frisco neighborhoods',
     highlights: [
       { icon: Route, text: 'High-Traffic Corridor' },
       { icon: House, text: 'Growing Neighborhoods' }
@@ -55,9 +55,9 @@ const locations = [
     corridor: 'Hwy 175 Corridor',
     address: '199 N Hwy 175 #130, Seagoville, TX 75159',
     description:
-      'A conveniently accessible studio serving Seagoville and nearby Southeast DFW communities.',
+      'A conveniently accessible studio serving Seagoville and nearby Southeast DFW communities',
     additional:
-      'Positioned along the Hwy 175 corridor with strong local residential density and ample parking.',
+      'Positioned along the Hwy 175 corridor with strong local residential density and ample parking',
     highlights: [
       { icon: Navigation, text: 'Easy Highway Access' },
       { icon: CarFront, text: 'Ample Parking' }
@@ -69,6 +69,8 @@ const locations = [
 ];
 
 function LocationCard({ location }) {
+  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.address)}`;
+
   return (
     <article className={`location-card location-card-${location.theme}`}>
       <div className="location-card-top">
@@ -76,9 +78,11 @@ function LocationCard({ location }) {
           {location.number}
         </span>
 
-        <span className="location-card-tag">
-          THE CUT STUDIO
-        </span>
+        <img
+          src={logo}
+          alt="The Cut Studio"
+          className="location-card-logo"
+        />
 
         <MapPin size={25} className="location-card-pin" />
       </div>
@@ -90,10 +94,16 @@ function LocationCard({ location }) {
 
         <h3>{location.name}</h3>
 
-        <div className="location-address">
-          <MapPin size={17} />
+        <a
+          href={mapUrl}
+          className="location-address"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`View ${location.name} address on Google Maps`}
+        >
+          <MapPin size={19} />
           <span>{location.address}</span>
-        </div>
+        </a>
 
         <p className="location-description">
           {location.description}
@@ -147,11 +157,11 @@ function Locations() {
               EXPLORE OUR LOCATIONS
             </span>
 
-            <h2>Find the Studio That Fits Your Journey.</h2>
+            <h2>FIND YOUR PLACE AT THE CUT STUDIO</h2>
 
             <p>
               Three locations across the DFW area. Explore each studio
-              and discover its surrounding community.
+              and discover its surrounding community
             </p>
           </div>
 
@@ -167,7 +177,6 @@ function Locations() {
         </div>
       </section>
 
-     
       <Footer />
     </main>
   );

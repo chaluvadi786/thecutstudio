@@ -17,8 +17,8 @@ function HomeIntro() {
           </span>
 
           <h2>
-            More Than a Chair.
-            <span> A Place to Build Your Name.</span>
+            MORE THAN A CHAIR
+            A PLACE TO BUILD YOUR NAME
           </h2>
 
           <p>
@@ -32,7 +32,8 @@ function HomeIntro() {
           
 
           <Link to="/rentals" className="home-section-btn">
-            Discover Your Opportunity <ArrowRight size={18} />
+            DISCOVER YOUR OPPORTUNITY
+            <ArrowRight size={18} />
           </Link>
         </div>
       </div>

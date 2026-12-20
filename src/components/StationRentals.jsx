@@ -96,7 +96,7 @@ function StationRentals() {
               <h2>
                 Independence Without
                 <br />
-                the <em>Setup Hassle</em>
+                the Setup Hassle
               </h2>
 
               <span className="sr-gold-rule" />
@@ -129,11 +129,11 @@ function StationRentals() {
 
             <span className="sr-eyebrow">
               <Scissors size={18} />
-              YOUR CAREER. YOUR CHOICE.
+              YOUR CAREER YOUR CHOICE
             </span>
 
             <h2>
-              Two Ways to Thrive at <em>The Cut Studio.</em>
+              Two Ways to Thrive at The Cut Studio
             </h2>
 
             <p>
@@ -150,7 +150,7 @@ function StationRentals() {
 
               <div className="sr-card-top">
 
-                <span className="sr-number">01</span>
+                <span className="sr-number"><Eye size={20} color="#38B6FF" /></span>
 
                 <div>
                   <small>FOR ESTABLISHED PROS</small>
@@ -181,7 +181,7 @@ function StationRentals() {
 
               <div className="sr-card-top">
 
-                <span className="sr-number">02</span>
+                <span className="sr-number"><Eye size={20} color="#38B6FF" /></span>
 
                 <div>
                   <small>FOR GROWING TALENT</small>
@@ -233,7 +233,7 @@ function StationRentals() {
               <h2>
                 Find the Working Arrangement
                 <br />
-                That Fits <em>Your Goals</em>
+                That Fits Your Goals
               </h2>
 
               <span className="sr-gold-rule" />
@@ -280,7 +280,7 @@ function StationRentals() {
                 <h2>
                   Bring Your Expertise
                   <br />
-                  to <em>Our Studio</em>
+                  to Our Studio
                 </h2>
 
                 <span className="sr-gold-rule" />

@@ -10,7 +10,7 @@
   --locations-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
 
   background: #f5f3ff;
-  color: #343b58;
+  color: #000000;
   font-family: var(--locations-font-body);
   font-size: 15px;
   font-weight: 400;
@@ -22,10 +22,9 @@
   margin: 0 auto;
 }
 
-
-/* =========================
+/* =========================================
    IMAGE BANNER
-========================= */
+========================================= */
 
 .locations-banner {
   width: min(1440px, calc(100% - 48px));
@@ -44,10 +43,9 @@
   object-position: center;
 }
 
-
-/* =========================
+/* =========================================
    INTRODUCTION
-========================= */
+========================================= */
 
 .locations-intro {
   max-width: 850px;
@@ -62,7 +60,7 @@
   gap: 8px;
   color: #7900e8;
   font-family: var(--locations-font-body);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -86,7 +84,7 @@
 .locations-intro p {
   max-width: 790px;
   margin: 12px auto 0;
-  color: #707895;
+  color: #000000;
   font-family: var(--locations-font-body);
   font-size: 15px;
   font-weight: 400;
@@ -95,22 +93,25 @@
 }
 
 .locations-intro .locations-intro-lead {
-  color: #343b58;
+  color: #000000;
   font-size: 17px;
   font-weight: 700;
   line-height: 1.7;
 }
 
-
-/* =========================
+/* =========================================
    NETWORK SECTION
-========================= */
+========================================= */
 
 .locations-network-section {
   padding: 85px 0 100px;
-  background: #fff;
+  background: #ffffff;
   position: relative;
 }
+
+/* =========================================
+   LOCATIONS HEADING
+========================================= */
 
 .locations-section-heading {
   max-width: 720px;
@@ -127,17 +128,16 @@
 .locations-section-heading p {
   max-width: 600px;
   margin: 0 auto;
-  color: #707895;
+  color: #000000;
   font-family: var(--locations-font-body);
   font-size: 15px;
   font-weight: 400;
   line-height: 1.85;
 }
 
-
-/* =========================
-   LOCATION CARDS
-========================= */
+/* =========================================
+   LOCATION CARDS GRID
+========================================= */
 
 .locations-grid {
   display: grid;
@@ -146,9 +146,15 @@
   align-items: stretch;
 }
 
+/* =========================================
+   LOCATION CARD
+========================================= */
+
 .location-card {
   --card-accent: #123fe5;
   --card-light: #e7f0ff;
+  --card-cta: #9bcaf0;
+  --card-cta-hover: #82b9e5;
 
   display: flex;
   flex-direction: column;
@@ -156,7 +162,7 @@
   overflow: hidden;
   border: 1px solid #e9e8f2;
   border-radius: 19px;
-  background: #fff;
+  background: #ffffff;
   box-shadow: 0 12px 35px rgba(16, 38, 110, 0.07);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -166,23 +172,36 @@
   box-shadow: 0 22px 45px rgba(16, 38, 110, 0.13);
 }
 
+/* AUBREY - SOFT BLUE */
+
 .location-card-blue {
   --card-accent: #123fe5;
   --card-light: #e7f0ff;
+  --card-cta: #9bcaf0;
+  --card-cta-hover: #82b9e5;
 }
+
+/* LITTLE ELM - SOFT LAVENDER */
 
 .location-card-purple {
   --card-accent: #7900e8;
   --card-light: #f1e6ff;
+  --card-cta: #c9b0e9;
+  --card-cta-hover: #b99bdc;
 }
+
+/* SEAGOVILLE - SOFT MINT GREEN */
 
 .location-card-green {
   --card-accent: #00a94f;
   --card-light: #e4ffef;
+  --card-cta: #addfc0;
+  --card-cta-hover: #91d0aa;
 }
 
-
-/* CARD HEADER */
+/* =========================================
+   CARD HEADER
+========================================= */
 
 .location-card-top {
   position: relative;
@@ -216,16 +235,16 @@
   letter-spacing: 0.5px;
 }
 
-.location-card-tag {
+/* LOCATION LOGO */
+
+.location-card-logo {
   position: absolute;
-  top: 31px;
-  right: 65px;
-  color: var(--card-accent);
-  font-family: var(--locations-font-body);
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 1.4px;
-  text-transform: uppercase;
+  top: 12px;
+  right: 18px;
+  z-index: 2;
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
 }
 
 .location-card-pin {
@@ -235,8 +254,9 @@
   color: var(--card-accent);
 }
 
-
-/* CARD CONTENT */
+/* =========================================
+   CARD CONTENT
+========================================= */
 
 .location-card-content {
   display: flex;
@@ -245,17 +265,21 @@
   padding: 27px 25px 25px;
 }
 
+/* Corridor above location name */
+
 .location-corridor {
   color: var(--card-accent);
   font-family: var(--locations-font-body);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 1.4px;
   text-transform: uppercase;
 }
 
+/* Location name */
+
 .location-card-content h3 {
-  margin: 8px 0 13px;
+  margin: 5px 0 7px;
   color: #10266e;
   font-family: var(--locations-font-heading);
   font-size: 36px;
@@ -264,16 +288,22 @@
   letter-spacing: 0.2px;
 }
 
+/* =========================================
+   CLICKABLE LOCATION ADDRESS
+========================================= */
+
 .location-address {
   display: flex;
   align-items: flex-start;
-  gap: 9px;
-  margin: 0 0 18px;
-  color: #707895;
+  gap: 8px;
+  margin: 0 0 16px;
+  color: #000000;
   font-family: var(--locations-font-body);
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 1.7;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.55;
+  text-decoration: none;
+  transition: color 0.25s ease;
 }
 
 .location-address svg {
@@ -282,18 +312,28 @@
   color: var(--card-accent);
 }
 
+.location-address:hover {
+  color: var(--card-accent);
+  text-decoration: underline;
+}
+
+/* =========================================
+   LOCATION DESCRIPTION
+========================================= */
+
 .location-description {
   min-height: 78px;
   margin: 0;
-  color: #525b77;
+  color: #000000;
   font-family: var(--locations-font-body);
   font-size: 13px;
   font-weight: 400;
   line-height: 1.85;
 }
 
-
-/* HIGHLIGHTS */
+/* =========================================
+   LOCATION HIGHLIGHTS
+========================================= */
 
 .location-highlights {
   display: flex;
@@ -320,22 +360,24 @@
   flex-shrink: 0;
 }
 
-
-/* ADDITIONAL DETAILS */
+/* =========================================
+   ADDITIONAL DETAILS
+========================================= */
 
 .location-additional {
   flex: 1;
   padding: 15px 0;
   border-top: 1px solid #ecebf3;
-  color: #707895;
+  color: #000000;
   font-family: var(--locations-font-body);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 400;
-  line-height: 1.8;
+  line-height: 1.75;
 }
 
-
-/* CARD BUTTON */
+/* =========================================
+   LOCATION CARD CTA
+========================================= */
 
 .location-card-link {
   display: flex;
@@ -345,29 +387,35 @@
   margin-top: 16px;
   padding: 14px 17px;
   border-radius: 9px;
-  background: var(--card-accent);
-  color: #fff;
+  background: var(--card-cta);
+  color: #17324d;
   font-family: var(--locations-font-body);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.2px;
   text-decoration: none;
+  text-transform: uppercase;
   transition: background 0.25s ease, transform 0.25s ease;
 }
 
 .location-card-link:hover {
-  background: #10266e;
+  background: var(--card-cta-hover);
+  color: #17324d;
   transform: translateX(3px);
 }
 
 .location-card-link svg {
   flex-shrink: 0;
+  transition: transform 0.25s ease;
 }
 
+.location-card-link:hover svg {
+  transform: translateX(4px);
+}
 
-/* =========================
+/* =========================================
    FINAL CTA
-========================= */
+========================================= */
 
 .locations-choice-section {
   padding: 75px 0;
@@ -389,7 +437,7 @@
   justify-content: center;
   border-radius: 18px;
   background: #123fe5;
-  color: #fff;
+  color: #ffffff;
 }
 
 .locations-choice-copy {
@@ -405,7 +453,7 @@
 .locations-choice-copy p {
   max-width: 650px;
   margin: 0;
-  color: #707895;
+  color: #000000;
   font-family: var(--locations-font-body);
   font-size: 14px;
   font-weight: 400;
@@ -420,12 +468,13 @@
   padding: 16px 22px;
   border-radius: 9px;
   background: #123fe5;
-  color: #fff;
+  color: #ffffff;
   font-family: var(--locations-font-body);
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.2px;
   text-decoration: none;
+  text-transform: uppercase;
   white-space: nowrap;
   transition: background 0.25s ease, transform 0.25s ease;
 }
@@ -435,10 +484,9 @@
   transform: translateY(-3px);
 }
 
-
-/* =========================
+/* =========================================
    TABLET
-========================= */
+========================================= */
 
 @media (max-width: 1000px) {
   .locations-grid {
@@ -462,10 +510,9 @@
   }
 }
 
-
-/* =========================
+/* =========================================
    MOBILE
-========================= */
+========================================= */
 
 @media (max-width: 650px) {
   .locations-container {
@@ -485,7 +532,7 @@
   }
 
   .locations-section-label {
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 1.6px;
   }
 
@@ -535,16 +582,36 @@
     min-height: 135px;
   }
 
+  .location-card-logo {
+    width: 80px;
+    height: 80px;
+    top: 12px;
+    right: 14px;
+  }
+
   .location-card-content {
     padding: 23px 20px;
   }
 
   .location-card-content h3 {
     font-size: 33px;
+    margin: 5px 0 7px;
+  }
+
+  .location-address {
+    font-size: 14px;
   }
 
   .location-description {
     min-height: auto;
+  }
+
+  .location-additional {
+    font-size: 14px;
+  }
+
+  .location-card-link {
+    font-size: 13px;
   }
 
   .locations-choice-section {
@@ -586,23 +653,62 @@
   .locations-choice-button {
     width: 100%;
     padding: 15px;
-    font-size: 12px;
+    font-size: 13px;
   }
 }
 
-
-/* =========================
+/* =========================================
    SMALL MOBILE
-========================= */
+========================================= */
+
+@media (max-width: 480px) {
+  .locations-intro h1 {
+    font-size: 32px;
+  }
+
+  .locations-section-heading h2 {
+    font-size: clamp(26px, 6vw, 30px);
+  }
+
+  .locations-section-heading p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .location-card-image {
+    height: 210px;
+  }
+
+  .location-card-title h3 {
+    font-size: 23px;
+  }
+
+  .locations-choice-copy h2 {
+    font-size: 25px;
+  }
+
+  .locations-choice-copy p {
+    font-size: 13px;
+  }
+
+  .locations-choice-button {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
 
 @media (max-width: 380px) {
   .location-card-number {
     font-size: 54px;
   }
 
-  .location-card-tag {
-    font-size: 8px;
-    right: 58px;
+  .location-card-logo {
+    width: 80px;
+    height: 80px;
+    right: 12px;
   }
 
   .location-card-content h3 {
@@ -614,10 +720,30 @@
   }
 
   .locations-section-heading h2 {
-    font-size: 30px;
+    font-size: 25px;
   }
 
   .locations-choice-copy h2 {
     font-size: 25px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.locations-page a:focus-visible {
+  outline: 3px solid #f5cf55;
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .location-card,
+  .location-card-link,
+  .location-card-link svg,
+  .location-address,
+  .locations-choice-button {
+    transition: none !important;
   }
 }

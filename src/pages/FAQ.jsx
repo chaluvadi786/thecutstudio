@@ -1,9 +1,9 @@
 
 import { useState } from 'react';
+
 import {
   ChevronDown,
   HelpCircle,
-  Scissors,
   Armchair,
   CalendarCheck,
   BadgeCheck,
@@ -25,7 +25,6 @@ const faqs = [
     answer: (
       <div className="faq-option-grid">
         <div className="faq-option-card weekly">
-          <span className="faq-option-number">01</span>
           <h4>Weekly Station Rental</h4>
           <p>
             You operate as an independent business owner. You pay a flat
@@ -35,7 +34,6 @@ const faqs = [
         </div>
 
         <div className="faq-option-card commission">
-          <span className="faq-option-number">02</span>
           <h4>Commission Split</h4>
           <p>
             Ideal if you are building your clientele or prefer zero fixed
@@ -62,7 +60,10 @@ const faqs = [
           <li>Access to station-side sinks and shampoo bowls.</li>
           <li>All utilities: water, electricity, and high-speed Wi-Fi.</li>
           <li>On-site washer and dryer access.</li>
-          <li>Full use of the private breakroom with refrigerator, dining table, and chairs.</li>
+          <li>
+            Full use of the private breakroom with refrigerator,
+            dining table, and chairs.
+          </li>
         </ul>
       </>
     )
@@ -91,6 +92,7 @@ const faqs = [
           booking app (such as Squire, theCut, Booksy, Vagaro, or
           GlossGenius) and manage your own payment processing.
         </p>
+
         <p>
           Commission barbers are integrated directly into our shop's
           booking and walk-in management system.
@@ -153,26 +155,26 @@ function FAQ() {
 
   return (
     <main className="faq-page">
-<SEO
-    title="FAQ | Booth Rental & Barber Careers at The Cut Studio (DFW)"
-    description="Have questions about weekly barber chair rentals, commission splits, TDLR licensing, or utilities at The Cut Studio? Get answers for our Aubrey, Little Elm, and Seagoville shops."
-    canonical="https://thecutstudio.net/faq"
-  />
+
+      <SEO
+        title="FAQ | Booth Rental & Barber Careers at The Cut Studio (DFW)"
+        description="Have questions about weekly barber chair rentals, commission splits, TDLR licensing, or utilities at The Cut Studio? Get answers for our Aubrey, Little Elm, and Seagoville shops."
+        canonical="https://thecutstudio.net/faq"
+      />
 
       <section className="faq-main-section">
         <div className="faq-container">
 
           {/* PAGE INTRO */}
           <div className="faq-page-heading">
+
             <div className="faq-heading-icon">
               <HelpCircle size={27} />
             </div>
 
             <div className="faq-heading-copy">
-              <span className="faq-overline">THE CUT STUDIO · HELP CENTER</span>
-              <h1>
-                Frequently Asked <span>Questions</span>
-              </h1>
+              <h1>Frequently Asked Questions</h1>
+
               <p>
                 Everything you need to know about renting a station or
                 joining our commission team at The Cut Studio.
@@ -180,46 +182,45 @@ function FAQ() {
             </div>
 
             <div className="faq-heading-decoration">
-  <img src={cutStudioLogo} alt="The Cut Studio" />
-</div>
+              <img src={cutStudioLogo} alt="The Cut Studio" />
+            </div>
+
           </div>
 
           {/* FAQ COUNT */}
           <div className="faq-topline">
             <div>
-              <span className="faq-topline-label">FIND YOUR ANSWERS</span>
+              <span className="faq-topline-label">
+                FIND YOUR ANSWERS
+              </span>
+
               <h2>Common Questions</h2>
             </div>
-
-            <span className="faq-count">07 QUESTIONS</span>
           </div>
 
-          {/* FAQ GRID */}
+          {/* FAQ GRID – WITHOUT QUESTION NUMBERS */}
           <div className="faq-grid">
+
             {faqs.map((faq, index) => {
               const Icon = faq.icon;
               const isActive = activeFAQs.includes(index);
 
               return (
                 <article
-                  className={`faq-card faq-card-${index + 1} ${
-                    isActive ? 'is-open' : ''
-                  }`}
+                  className={`faq-card ${isActive ? 'is-open' : ''}`}
                   key={faq.question}
                 >
+
                   <button
                     type="button"
                     className="faq-card-question"
                     onClick={() => toggleFAQ(index)}
                     aria-expanded={isActive}
                   >
+
                     <div className="faq-card-top">
                       <span className="faq-card-icon">
                         <Icon size={21} strokeWidth={1.8} />
-                      </span>
-
-                      <span className="faq-card-number">
-                        {String(index + 1).padStart(2, '0')}
                       </span>
                     </div>
 
@@ -234,6 +235,7 @@ function FAQ() {
                     <span className="faq-card-toggle">
                       <ChevronDown size={19} />
                     </span>
+
                   </button>
 
                   {isActive && (
@@ -241,25 +243,29 @@ function FAQ() {
                       {faq.answer}
                     </div>
                   )}
+
                 </article>
               );
             })}
+
           </div>
 
           {/* BOTTOM NOTE */}
           <div className="faq-bottom-note">
+
             <span className="faq-bottom-icon">
               <HelpCircle size={21} />
             </span>
-            <p>
-              The Cut Studio
-            </p>
+
+            <p>The Cut Studio</p>
+
           </div>
 
         </div>
       </section>
 
       <Footer />
+
     </main>
   );
 }

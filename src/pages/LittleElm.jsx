@@ -18,7 +18,7 @@ const littleElm = {
   name: 'Little Elm',
   theme: 'ld-little-elm',
 
-  headline: 'Premier Barber Booth Rentals & Salon Careers in Little Elm, TX',
+  headline: 'Premier Barber Booth Rentals & Salon Careers in Little Elm',
 
   address: '1000 W Eldorado Pkwy #300, Little Elm, TX 75068',
 

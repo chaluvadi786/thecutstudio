@@ -39,7 +39,7 @@ function LocationDetail({ location }) {
           <div className="ld-hero-content">
             <span className="ld-eyebrow">
               <MapPin size={16} />
-              THE CUT STUDIO · {location.name.toUpperCase()}
+              THE CUT STUDIO  {location.name.toUpperCase()}
             </span>
 
             <h1>{location.headline}</h1>
@@ -79,7 +79,7 @@ function LocationDetail({ location }) {
       <section className="ld-section ld-why-section">
         <div className="ld-container">
           <div className="ld-section-heading">
-            <span className="ld-section-label">WHY WORK HERE?</span>
+            
             <h2>Why Work at The Cut Studio – {location.name}?</h2>
             <p>{location.whyIntro}</p>
           </div>
@@ -94,9 +94,7 @@ function LocationDetail({ location }) {
                     <Icon size={27} strokeWidth={1.8} />
                   </div>
 
-                  <span className="ld-feature-number">
-                    0{index + 1}
-                  </span>
+                 
 
                   <h3>{feature.title}</h3>
                   <p>{feature.description}</p>
@@ -119,9 +117,7 @@ function LocationDetail({ location }) {
               <span className="ld-section-label">VISIT OUR STUDIO</span>
               <h2>The Cut Studio – {location.name}</h2>
               <p>{location.address}</p>
-              <span className="ld-address-corridor">
-                {location.corridor}
-              </span>
+              
             </div>
 
             <a
@@ -160,7 +156,7 @@ function LocationDetail({ location }) {
                     <div className="ld-story-icon">
                       <Icon size={28} />
                     </div>
-                    <span>0{index + 1}</span>
+                    
                   </div>
 
                   <h3>{section.title}</h3>
@@ -184,9 +180,9 @@ function LocationDetail({ location }) {
             </div>
 
             <div className="ld-cta-copy">
-              <span>YOUR NEXT PROFESSIONAL STEP</span>
+              
               <h2>{location.finalTitle}</h2>
-              <p>{location.finalDescription}</p>
+             
             </div>
 
             <a href={applyLink} className="ld-button ld-cta-button">

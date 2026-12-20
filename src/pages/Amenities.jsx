@@ -39,7 +39,7 @@ const stationFeatures = [
   },
   {
     icon: PanelsTopLeft,
-    title: 'Full-Length Arched Mirrors',
+    title: 'Full-Length Mirrors',
     description:
       'Full-length mirrors with elegant gold frames.'
   },
@@ -232,13 +232,7 @@ function Amenities() {
       {/* AT YOUR STATION */}
       <section className="am-features-section">
         <div className="am-wrap">
-          <div className="am-section-heading">
-            <span className="am-eyebrow">YOUR WORKSPACE</span>
-            <h2>At Your Station</h2>
-            <p>
-              Professional station features designed for your day-to-day work.
-            </p>
-          </div>
+         
 
           <div className="am-feature-grid am-station-grid">
             {stationFeatures.map((feature, index) => (
@@ -280,7 +274,7 @@ function Amenities() {
       <section className="am-features-section am-environment-section">
         <div className="am-wrap">
           <div className="am-section-heading">
-            <span className="am-eyebrow">BEYOND YOUR STATION</span>
+           
             <h2>Shop Environment & Back-of-House</h2>
             <p>
               Shared spaces and facilities available throughout the studio.

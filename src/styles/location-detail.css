@@ -11,8 +11,8 @@
   --ld-accent: #f5cf55;
   --ld-light: #e7f0ff;
   --ld-heading: #10266e;
-  --ld-text: #343b58;
-  --ld-muted: #707895;
+  --ld-text: black;
+  --ld-muted: black;
   --ld-font-heading: var(--font-primary, 'Roboto'), sans-serif;
   --ld-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
 
@@ -45,7 +45,7 @@
 }
 
 /* =====================================================
-   HERO – COMPACT PREMIUM DESIGN
+   HERO – SOFTER LOCATION COLORS
 ===================================================== */
 
 .ld-hero {
@@ -56,8 +56,8 @@
   overflow: hidden;
   border-radius: 0 0 28px 28px;
   background:
-    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.22), transparent 23%),
-    linear-gradient(120deg, var(--ld-primary-dark), var(--ld-primary) 68%, #6542e8);
+    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.12), transparent 23%),
+    linear-gradient(120deg, #3155bd, #5276e8 68%, #8170d8);
 }
 
 .ld-hero::before {
@@ -84,16 +84,20 @@
   pointer-events: none;
 }
 
+/* Little Elm – softer purple */
+
 .ld-little-elm .ld-hero {
   background:
-    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.2), transparent 23%),
-    linear-gradient(120deg, #411496, #7900e8 68%, #a34dff);
+    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.12), transparent 23%),
+    linear-gradient(120deg, #6841a8, #9360d1 68%, #b18be0);
 }
+
+/* Seagoville – softer green */
 
 .ld-seagoville .ld-hero {
   background:
-    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.2), transparent 23%),
-    linear-gradient(120deg, #006941, #00a957 68%, #00c957);
+    radial-gradient(circle at 85% 15%, rgba(245, 207, 85, 0.12), transparent 23%),
+    linear-gradient(120deg, #287b55, #49a878 68%, #79c69a);
 }
 
 .ld-hero-inner {
@@ -115,7 +119,7 @@
   gap: 9px;
   padding: 7px 14px;
   border: 1px solid rgba(255,255,255,0.25);
-  border-radius: 30px;
+  border-radius: 10px;
   background: rgba(255,255,255,0.13);
   color: var(--ld-accent);
   font-family: var(--ld-font-body);
@@ -181,9 +185,9 @@
   min-height: 45px;
   padding: 11px 20px;
   border: 1px solid transparent;
-  border-radius: 50px;
+  border-radius: 10px;
   font-family: var(--ld-font-body);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.3px;
   text-decoration: none;
@@ -346,7 +350,7 @@
   padding: 27px;
   overflow: hidden;
   border: 1px solid rgba(18,63,229,0.09);
-  border-radius: 20px;
+  border-radius: 10px;
   background: #fff;
   box-shadow: 0 8px 26px rgba(22,34,85,0.055);
   transition: 0.25s ease;
@@ -364,7 +368,7 @@
   width: 52px;
   height: 52px;
   margin-bottom: 16px;
-  border-radius: 15px;
+  border-radius: 10px;
   background: var(--ld-light);
   color: var(--ld-primary);
 }
@@ -429,7 +433,7 @@
   gap: 20px;
   padding: 27px 30px;
   border: 1px solid rgba(18,63,229,0.08);
-  border-radius: 20px;
+  border-radius: 10px;
   background: linear-gradient(110deg, #fff, var(--ld-light));
   box-shadow: 0 12px 35px rgba(22,34,85,0.06);
 }
@@ -441,7 +445,7 @@
   justify-content: center;
   width: 60px;
   height: 60px;
-  border-radius: 17px;
+  border-radius: 10px;
   background: var(--ld-primary);
   color: #fff;
 }
@@ -483,11 +487,11 @@
   justify-content: center;
   gap: 9px;
   padding: 12px 18px;
-  border-radius: 50px;
+  border-radius: 10px;
   background: var(--ld-primary);
   color: #fff;
   font-family: var(--ld-font-body);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: 0.2px;
   text-decoration: none;
@@ -523,7 +527,7 @@
   flex-direction: column;
   padding: 25px;
   border: 1px solid rgba(18,63,229,0.08);
-  border-radius: 18px;
+  border-radius: 10px;
   background: #f9f8ff;
   box-shadow: 0 7px 23px rgba(22,34,85,0.045);
   transition: 0.25s ease;
@@ -555,7 +559,7 @@
   justify-content: center;
   width: 50px;
   height: 50px;
-  border-radius: 15px;
+  border-radius: 10px;
   background: var(--ld-light);
   color: var(--ld-primary);
 }
@@ -605,7 +609,7 @@
   align-items: center;
   gap: 22px;
   padding: 32px;
-  border-radius: 22px;
+  border-radius: 10px;
   background:
     radial-gradient(circle at 90% 20%, rgba(245,207,85,0.18), transparent 25%),
     linear-gradient(115deg, var(--ld-primary-dark), var(--ld-primary));
@@ -620,7 +624,7 @@
   width: 64px;
   height: 64px;
   border: 1px solid rgba(255,255,255,0.25);
-  border-radius: 18px;
+  border-radius: 10px;
   background: rgba(255,255,255,0.13);
   color: var(--ld-accent);
 }
@@ -743,7 +747,7 @@
   .ld-button {
     width: 100%;
     min-height: 44px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .ld-section {

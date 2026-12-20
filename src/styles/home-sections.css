@@ -24,8 +24,8 @@
   width: fit-content;
   margin-top: 15px;
   padding: 14px 23px;
-  border-radius: 9px;
-  background: var(--color-primary);
+  border-radius: 10px;
+  background:  #38B6FF;
   color: #fff;
   font-family: var(--font-secondary);
   font-size: 14px;
@@ -36,7 +36,7 @@
 }
 
 .home-section-btn:hover {
-  background: var(--color-primary-dark);
+  background:  #38B6FF;
   transform: translateY(-3px);
 }
 
@@ -63,8 +63,8 @@
   height: 420px;
   min-height: 420px;
   overflow: hidden;
-  border-radius: 22px;
-  box-shadow: var(--shadow-card);
+  border-radius: 10px;
+  
   background: #f5f3ff;
 }
 
@@ -80,8 +80,8 @@
 .home-ambition-content h2,
 .home-locations-heading h2 {
   margin-bottom: 22px;
-  color: var(--color-text);
-  font-family: var(--font-primary);
+  color: var(--color-heading);
+  font-family: 'Montserrat', sans-serif;
   font-size: clamp(32px, 3.5vw, 46px);
   font-weight: 600;
   line-height: 1.15;
@@ -127,8 +127,8 @@
   position: relative;
   height: 440px;
   overflow: hidden;
-  border-radius: 22px;
-  box-shadow: var(--shadow-card);
+  border-radius: 10px;
+ 
 }
 
 .home-ambition-image img {
@@ -145,7 +145,7 @@
   right: 20px;
   bottom: 20px;
   padding: 20px;
-  border-radius: 12px;
+  border-radius: 10px;
   background: rgba(9, 41, 168, 0.92);
   color: #fff;
 }
@@ -193,9 +193,9 @@
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   overflow: hidden;
-  border-radius: 22px;
+  border-radius: 10px;
   background: var(--color-background);
-  box-shadow: var(--shadow-card);
+
 }
 
 .home-location-image {

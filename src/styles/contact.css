@@ -11,8 +11,8 @@
   --cp-yellow: #f5cf55;
   --cp-green: #00a957;
   --cp-heading: #10266e;
-  --cp-text: #343b58;
-  --cp-muted: #707895;
+  --cp-text:black;
+  --cp-muted:black;
   --cp-background: #f5f3ff;
   --cp-border: #e8eaf5;
   --cp-white: #ffffff;
@@ -76,23 +76,25 @@
   padding: 38px 0;
   display: flex;
   align-items: center;
+
   background:
     radial-gradient(
       circle at 12% 15%,
-      rgba(245, 207, 85, 0.19),
+      rgba(245, 207, 85, 0.12),
       transparent 27%
     ),
     radial-gradient(
       circle at 88% 85%,
-      rgba(121, 0, 232, 0.28),
+      rgba(121, 0, 232, 0.13),
       transparent 32%
     ),
     linear-gradient(
       115deg,
-      #0929a8 0%,
-      #123fe5 58%,
-      #7900e8 100%
+      #2445b8 0%,
+      #3156d5 58%,
+      #6840b5 100%
     );
+
   border-radius: 0 0 30px 30px;
 }
 
@@ -141,7 +143,7 @@
   gap: 9px;
   padding: 8px 15px;
   border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 30px;
+  border-radius: 10px;
   color: var(--cp-yellow);
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(8px);
@@ -192,7 +194,7 @@
   justify-content: center;
   gap: 10px;
   padding: 12px 23px;
-  border-radius: 50px;
+  border-radius: 10px;
   font-family: var(--cp-font-body);
   font-size: 14px;
   font-weight: 700;
@@ -263,7 +265,7 @@
   position: relative;
   z-index: 1;
   border: 1px solid rgba(255, 255, 255, 0.35);
-  border-radius: 23px;
+  border-radius: 10px;
   background: rgba(255, 255, 255, 0.13);
   backdrop-filter: blur(12px);
   box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
@@ -277,7 +279,7 @@
   display: grid;
   place-items: center;
   margin-bottom: 13px;
-  border-radius: 18px;
+  border-radius: 10px;
   background: rgba(245, 207, 85, 0.18);
   color: var(--cp-yellow);
 }
@@ -359,7 +361,7 @@
   min-height: 225px;
   padding: 30px 27px;
   border: 1px solid var(--cp-border);
-  border-radius: 20px;
+  border-radius: 10px;
   background: #fff;
   box-shadow: 0 8px 28px rgba(16, 38, 110, 0.055);
   transition: all 0.3s ease;
@@ -394,7 +396,7 @@
   display: grid;
   place-items: center;
   margin-bottom: 20px;
-  border-radius: 17px;
+  border-radius: 10px;
 }
 
 .phone-icon {
@@ -521,7 +523,7 @@
   margin-top: 34px;
   padding: 19px;
   border: 1px solid var(--cp-border);
-  border-radius: 17px;
+  border-radius: 10px;
   background: #fff;
   box-shadow: 0 7px 22px rgba(16, 38, 110, 0.045);
   transition: all 0.25s ease;
@@ -538,7 +540,7 @@
   display: grid;
   place-items: center;
   flex-shrink: 0;
-  border-radius: 15px;
+  border-radius: 10px;
   background: #e7f0ff;
   color: var(--cp-blue);
 }
@@ -565,7 +567,7 @@
 .contact-form-card {
   padding: 36px;
   border: 1px solid rgba(232, 234, 245, 0.9);
-  border-radius: 24px;
+  border-radius: 10px;
   background: #fff;
   box-shadow:
     0 16px 45px rgba(16, 38, 110, 0.075),
@@ -620,7 +622,7 @@
   min-width: 0;
   padding: 13px 14px;
   border: 1px solid #e1e5f1;
-  border-radius: 11px;
+  border-radius: 10px;
   outline: none;
   background: #fafaff;
   color: var(--cp-text);
@@ -672,7 +674,7 @@
   justify-content: center;
   gap: 10px;
   border: 0;
-  border-radius: 11px;
+  border-radius: 10px;
   background: linear-gradient(110deg, var(--cp-blue), var(--cp-purple));
   color: #fff;
   font-family: var(--cp-font-body);
@@ -704,7 +706,7 @@
   margin-bottom: 20px;
   padding: 14px;
   border: 1px solid #c8f1d9;
-  border-radius: 11px;
+  border-radius: 10px;
   background: #e4ffef;
   color: #006941;
   font-family: var(--cp-font-body);
@@ -737,7 +739,7 @@
   overflow: hidden;
   padding: 27px;
   border: 1px solid var(--cp-border);
-  border-radius: 20px;
+  border-radius: 10px;
   background: #fff;
   box-shadow: 0 8px 28px rgba(16, 38, 110, 0.055);
   transition: all 0.3s ease;
@@ -788,7 +790,7 @@
   height: 49px;
   display: grid;
   place-items: center;
-  border-radius: 15px;
+  border-radius: 10px;
   background: #e7f0ff;
   color: var(--cp-blue);
 }
@@ -857,6 +859,63 @@
 }
 
 /* =========================================
+   LOCATION GOOGLE MAPS
+========================================= */
+
+.contact-location-map {
+  width: 100%;
+  height: 220px;
+  margin: 18px 0 12px;
+  overflow: hidden;
+  border: 1px solid var(--cp-border);
+  border-radius: 10px;
+  background: #f1f5f9;
+}
+
+.contact-location-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contact-location-map-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 15px;
+  margin: 0 0 15px;
+  border: 1px solid #38b6ff;
+  border-radius: 8px;
+  background: #38b6ff;
+  color: #10266e;
+  font-family: var(--cp-font-body);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  transition: all 0.25s ease;
+}
+
+.contact-location-map-btn:hover {
+  transform: translateY(-2px);
+  border-color: #159fef;
+  background: #159fef;
+  color: #10266e;
+}
+
+.contact-location-map-btn svg {
+  flex-shrink: 0;
+}
+
+.contact-location-map-btn svg:last-child {
+  margin-left: auto;
+}
+
+/* =========================================
    FINAL CTA
 ========================================= */
 
@@ -870,7 +929,7 @@
   isolation: isolate;
   overflow: hidden;
   padding: 53px 30px;
-  border-radius: 25px;
+  border-radius: 10px;
   background:
     radial-gradient(
       circle at 8% 95%,
@@ -1098,7 +1157,7 @@
 
   .contact-form-card {
     padding: 25px 19px;
-    border-radius: 19px;
+    border-radius: 10px;
   }
 
   .contact-form-heading {
@@ -1150,7 +1209,7 @@
 
   .contact-final-content {
     padding: 40px 21px;
-    border-radius: 20px;
+    border-radius: 10px;
   }
 
   .contact-final-content h2 {
@@ -1159,6 +1218,18 @@
 
   .contact-final-content p {
     font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-location-map {
+    height: 200px;
+  }
+
+  .contact-location-map-btn {
+    min-height: 42px;
+    padding: 11px;
+    font-size: 12px;
   }
 }
 

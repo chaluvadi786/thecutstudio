@@ -18,7 +18,7 @@ const seagoville = {
   name: 'Seagoville',
   theme: 'ld-seagoville',
 
-  headline: 'Turnkey Barbershop & Salon Stations in Seagoville, TX',
+  headline: 'Turnkey Barbershop & Salon Stations in Seagoville',
 
   address: '199 N Hwy 175 #130, Seagoville, TX 75159',
 

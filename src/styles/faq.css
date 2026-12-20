@@ -10,7 +10,7 @@
   --faq-gold: #f5cf55;
   --faq-heading: #10266e;
   --faq-body: #343b58;
-  --faq-muted: #707895;
+  --faq-muted:black;
 
   --faq-font-heading: var(--font-primary, 'Roboto'), sans-serif;
   --faq-font-body: var(--font-secondary, 'Open Sans'), sans-serif;
@@ -279,7 +279,7 @@
   margin-bottom: 7px;
   color: #7900e8;
   font-family: var(--faq-font-body);
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: 1.5px;
   line-height: 1.5;

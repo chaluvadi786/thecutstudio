@@ -17,7 +17,7 @@ const aubrey = {
   name: 'Aubrey',
   theme: 'ld-aubrey',
 
-  headline: 'Luxury Barber & Salon Stations for Rent in Aubrey, TX',
+  headline: 'Luxury Barber & Salon Stations for Rent in Aubrey',
 
   address: '501 Pine Ridge St #300, Aubrey, TX 76227',
 

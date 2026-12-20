@@ -10,7 +10,7 @@
   --am-purple: #6c12c9;
   --am-gold: #f5ce55;
   --am-ink: #101b43;
-  --am-body: #29314e;
+  --am-body: black;;
   --am-lilac: #f5f2ff;
 
   --am-font-heading: var(--font-primary, 'Roboto'), sans-serif;
@@ -92,7 +92,7 @@
   object-fit: cover;
   object-position: center;
   border: 4px solid var(--am-gold);
-  border-radius: 30px;
+  border-radius: 10px;
 }
 
 .am-intro-photo {
@@ -117,7 +117,7 @@
   place-items: center;
   background: #fff2c9;
   color: var(--am-navy);
-  border-radius: 17px;
+  border-radius: 10px;
 }
 
 .am-heading-row h2 {
@@ -134,7 +134,7 @@
   height: 4px;
   background: var(--am-gold);
   margin-top: 13px;
-  border-radius: 5px;
+  border-radius: 10px;
 }
 
 .am-intro-copy p {
@@ -165,7 +165,7 @@
   align-items: center;
   justify-content: center;
   padding: 9px 22px;
-  border-radius: 30px;
+  border-radius: 10px;
   background: #fff0be;
   color: var(--am-ink);
   font-family: var(--am-font-body);
@@ -219,7 +219,7 @@
   padding: 23px 21px;
   background: rgba(255, 255, 255, 0.94);
   border: 1px solid #d9d9ed;
-  border-radius: 20px;
+  border-radius: 10px;
   box-shadow: 0 8px 22px rgba(23, 32, 74, 0.055);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -235,7 +235,7 @@
   flex: 0 0 55px;
   display: grid;
   place-items: center;
-  border-radius: 16px;
+  border-radius: 10px;
 }
 
 .am-feature-blue .am-feature-icon {
@@ -383,7 +383,7 @@
   justify-content: center;
   gap: 11px;
   border: 2px dashed #b9a6e5;
-  border-radius: 19px;
+  border-radius: 10px;
   color: var(--am-purple);
   background: linear-gradient(145deg, #e6edff, #f5f2ff);
 }
@@ -431,7 +431,7 @@
   min-height: 145px;
   margin: 34px auto 0;
   padding: 25px 32px;
-  border-radius: 24px;
+  border-radius: 10px;
   display: grid;
   grid-template-columns: 85px minmax(0, 1fr) auto;
   align-items: center;
@@ -486,7 +486,7 @@
   align-items: center;
   justify-content: center;
   gap: 13px;
-  border-radius: 17px;
+  border-radius: 10px;
   background: linear-gradient(110deg, #ffe28b, #f5c43f);
   color: #101a3d !important;
   font-family: var(--am-font-body);
@@ -574,7 +574,7 @@
 
   .am-photo {
     height: 210px;
-    border-radius: 23px;
+    border-radius: 10px;
   }
 
   .am-heading-row {
@@ -585,7 +585,7 @@
     width: 53px;
     height: 53px;
     flex-basis: 53px;
-    border-radius: 14px;
+    border-radius: 10px;
   }
 
   .am-heading-row h2,
@@ -630,7 +630,7 @@
 
   .am-feature-card {
     padding: 19px 16px;
-    border-radius: 17px;
+    border-radius: 10px;
   }
 
   .am-feature-copy h3 {
@@ -698,7 +698,7 @@
     text-align: center;
     padding: 24px 19px;
     gap: 15px;
-    border-radius: 18px;
+    border-radius: 10px;
     margin-top: 25px;
   }
 

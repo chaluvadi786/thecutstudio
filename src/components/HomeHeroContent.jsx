@@ -27,8 +27,8 @@ function HomeHeroContent() {
           </div>
 
           <h1>
-            Elevate Your Craft.
-            <span>Own Your Future.</span>
+            Elevate Your Craft
+            <span>Own Your Future</span>
           </h1>
 
           <p className="hero-description">
@@ -41,13 +41,13 @@ function HomeHeroContent() {
           <div className="home-hero-actions">
             <Link to="/contact" className="home-hero-btn primary">
               <CalendarDays size={19} />
-              Schedule a Private Tour
+              SCHEDULE A PRIVATE TOUR
               <ArrowRight size={18} />
             </Link>
 
             <Link to="/contact" className="home-hero-btn secondary">
               <UserRound size={19} />
-              Apply for a Station
+              APPLY FOR A STATION
             </Link>
           </div>
 

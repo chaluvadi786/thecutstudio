@@ -96,7 +96,7 @@ function Contact() {
 
             <h1>
               Let's Build Something
-              <span> Great Together.</span>
+              Great Together
             </h1>
 
             <p>
@@ -140,7 +140,7 @@ function Contact() {
         <div className="contact-container">
 
           <div className="contact-section-heading">
-            <span>WE'RE HERE TO HELP</span>
+           
             <h2>Get in Touch With Our Team</h2>
             <p>
               Reach out to us for station rental enquiries, commission
@@ -195,7 +195,7 @@ function Contact() {
 
             <h2>
               Tell Us What
-              <span> You're Looking For.</span>
+               You're Looking For
             </h2>
 
             <p>
@@ -348,6 +348,7 @@ function Contact() {
         </div>
       </section>
 
+      
       {/* LOCATIONS */}
       <section className="contact-locations-section">
         <div className="contact-container">
@@ -361,42 +362,83 @@ function Contact() {
           </div>
 
           <div className="contact-location-grid">
-            {locations.map((location) => (
-              <div
-                className={`contact-location-card ${location.color}`}
-                key={location.name}
-              >
-                <div className="contact-location-top">
-                  <div className="contact-location-icon">
-                    <Building2 size={25} />
-                  </div>
-                  <span>THE CUT STUDIO</span>
-                </div>
+            {locations.map((location) => {
+              const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                location.address
+              )}`;
 
-                <h3>{location.name}</h3>
+              const embedUrl = `https://www.google.com/maps?q=${encodeURIComponent(
+                location.address
+              )}&output=embed`;
 
-                <div className="contact-location-detail">
-                  <MapPin size={18} />
-                  <p>{location.address}</p>
-                </div>
-
-                <a href="tel:+14695368695" className="contact-location-link">
-                  <Phone size={16} /> {location.phone}
-                </a>
-
-                <a
-                  href={`mailto:${location.email}?subject=${encodeURIComponent(
-                    `Enquiry - ${location.name} Location`
-                  )}`}
-                  className="contact-location-link"
+              return (
+                <div
+                  className={`contact-location-card ${location.color}`}
+                  key={location.name}
                 >
-                  <Mail size={16} /> {location.email}
-                </a>
-              </div>
-            ))}
+                  <div className="contact-location-top">
+                    <div className="contact-location-icon">
+                      <Building2 size={25} />
+                    </div>
+                  </div>
+
+                  <h3>{location.name}</h3>
+
+                  <div className="contact-location-detail">
+                    <MapPin size={18} />
+                    <p>{location.address}</p>
+                  </div>
+
+                  {/* GOOGLE MAP */}
+                  <div className="contact-location-map">
+                    <iframe
+                      src={embedUrl}
+                      title={`${location.name} Google Maps`}
+                      width="100%"
+                      height="220"
+                      style={{ border: 0 }}
+                      loading="lazy"
+                      allowFullScreen
+                      referrerPolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                  </div>
+
+                  {/* VIEW MAP BUTTON */}
+                  <a
+                    href={mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="contact-location-map-btn"
+                  >
+                    <MapPin size={17} />
+                    View on Google Maps
+                    <ArrowRight size={16} />
+                  </a>
+
+                  <a
+                    href="tel:+14695368695"
+                    className="contact-location-link"
+                  >
+                    <Phone size={16} /> {location.phone}
+                  </a>
+
+                  <a
+                    href={`mailto:${location.email}?subject=${encodeURIComponent(
+                      `Enquiry - ${location.name} Location`
+                    )}`}
+                    className="contact-location-link"
+                  >
+                    <Mail size={16} /> {location.email}
+                  </a>
+
+                </div>
+              );
+            })}
           </div>
+
         </div>
       </section>
+
 
       {/* FINAL CTA */}
       <section className="contact-final-cta">

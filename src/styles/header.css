@@ -2,7 +2,7 @@
 /* =========================================
    THE CUT STUDIO - PREMIUM HEADER
    Typography: Roboto + Open Sans
-   Cobalt Blue | Gold | White
+   Light Cobalt Blue | Gold | White
 ========================================= */
 
 .site-header {
@@ -11,11 +11,11 @@
   width: 100%;
   background: linear-gradient(
     110deg,
-    #0929A8 0%,
-    #123FE5 55%,
-    #0929A8 100%
+    #2456E8 0%,
+    #4169F5 55%,
+    #2456E8 100%
   );
-  box-shadow: 0 5px 22px rgba(9, 41, 168, 0.17);
+  box-shadow: 0 5px 22px rgba(36, 86, 232, 0.17);
 }
 
 /* MAIN HEADER CONTAINER */
@@ -161,7 +161,7 @@
 
   width: 0;
   height: 2px;
-  border-radius: 5px;
+  border-radius: 10px;
 
   background: #F5CF55;
   transition: width 0.25s ease;
@@ -237,7 +237,7 @@
   padding: 9px;
 
   border: 1px solid rgba(18, 63, 229, 0.1);
-  border-radius: 12px;
+  border-radius: 10px;
 
   background: #FFFFFF;
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.18);
@@ -264,7 +264,7 @@
 
   padding: 12px 13px;
 
-  border-radius: 7px;
+  border-radius: 10px;
 
   color: #10266E;
   font-family: var(--font-secondary);
@@ -302,7 +302,7 @@
   padding: 0 21px;
 
   border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 30px;
+  border-radius: 10px;
 
   background: linear-gradient(
     135deg,
@@ -345,7 +345,7 @@
   height: 43px;
 
   border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 9px;
+  border-radius: 10px;
 
   background: rgba(255, 255, 255, 0.1);
   color: #FFFFFF;
@@ -356,7 +356,7 @@
 
 .mobile-menu-toggle:hover {
   background: #F5CF55;
-  color: #0929A8;
+  color: #2456E8;
 }
 
 /* LAPTOP RESPONSIVE */
@@ -446,7 +446,7 @@
     width: 100%;
     padding: 14px 22px 22px;
 
-    background: #0929A8;
+    background: #2456E8;
     box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
   }
 
@@ -490,7 +490,7 @@
     position: static;
     width: 100%;
     margin: 3px 0 8px;
-    border-radius: 8px;
+    border-radius: 10px;
     box-shadow: none;
     animation: none;
   }

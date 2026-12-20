@@ -16,7 +16,7 @@ import '../styles/home-after-advantages.css';
 
 const locations = [
   {
-    name: 'Aubrey',
+    name: 'AUBREY',
     state: 'TX',
     image: aubreyImage,
     description:
@@ -25,7 +25,7 @@ const locations = [
     
   },
   {
-    name: 'Little Elm',
+    name: 'LITTLE ELM',
     state: 'TX',
     image: littleElmImage,
     description:
@@ -34,7 +34,7 @@ const locations = [
     
   },
   {
-    name: 'Seagoville',
+    name: 'SEAGOVILLE',
     state: 'TX',
     image: seagovilleImage,
     description:
@@ -58,8 +58,8 @@ function HomeAfterAdvantages() {
             </span>
 
             <h2>
-              A Studio That
-              <span> Matches Your Ambition.</span>
+              A STUDIO THAT MATCHES YOUR AMBITION
+              
             </h2>
 
             <div className="ambition-divider"></div>
@@ -75,7 +75,7 @@ function HomeAfterAdvantages() {
             
 
             <Link to="/amenities" className="premium-button">
-              Explore the Studio
+              EXPLORE THE STUDIO
               <ArrowRight size={19} />
             </Link>
           </div>
@@ -108,8 +108,8 @@ function HomeAfterAdvantages() {
             </span>
 
             <h2>
-              Find Your Place at
-              <span> The Cut Studio.</span>
+              FIND YOUR PLACE AT
+              THE CUT STUDIO
             </h2>
 
             <p>
@@ -141,7 +141,7 @@ function HomeAfterAdvantages() {
                   <div className="location-card-title">
                     <MapPin size={23} />
                     <h3>
-                      {location.name}, <span>{location.state}</span>
+                      {location.name}, {location.state}
                     </h3>
                   </div>
 
@@ -151,7 +151,7 @@ function HomeAfterAdvantages() {
                     to={location.link}
                     className="location-card-button"
                   >
-                    Explore Location
+                    EXPLORE LOCATION
                     <ArrowRight size={18} />
                   </Link>
 

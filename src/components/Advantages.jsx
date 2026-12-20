@@ -39,7 +39,7 @@ function Advantages() {
         <div className="advantages-heading">
           <span className="heading-line"></span>
           <h2>
-            The Cut Studio <span>Advantage</span>
+            The Cut Studio Advantage
           </h2>
           <span className="heading-line"></span>
         </div>
