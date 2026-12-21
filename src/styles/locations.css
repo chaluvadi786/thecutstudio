@@ -200,57 +200,59 @@
 }
 
 /* =========================================
-   CARD HEADER
+   CARD HEADER - COMPACT DESIGN
 ========================================= */
 
 .location-card-top {
   position: relative;
-  min-height: 155px;
-  padding: 25px;
+  min-height: 110px;
+  height: 110px;
+  padding: 18px 25px;
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
   background: var(--card-light);
+  flex-shrink: 0;
 }
 
 .location-card-top::after {
   content: '';
   position: absolute;
-  width: 170px;
-  height: 170px;
-  right: -55px;
-  bottom: -105px;
-  border: 24px solid var(--card-accent);
+  width: 130px;
+  height: 130px;
+  right: -45px;
+  bottom: -85px;
+  border: 20px solid var(--card-accent);
   border-radius: 50%;
   opacity: 0.09;
 }
 
+/* CENTERED LOCATION NUMBER */
+
 .location-card-number {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
   color: var(--card-accent);
   font-family: var(--locations-font-heading);
-  font-size: 64px;
+  font-size: 54px;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.5px;
+  text-align: center;
 }
 
-/* LOCATION LOGO */
-
-.location-card-logo {
-  position: absolute;
-  top: 12px;
-  right: 18px;
-  z-index: 2;
-  width: 110px;
-  height: 110px;
-  object-fit: contain;
-}
+/* LOCATION PIN */
 
 .location-card-pin {
   position: absolute;
-  right: 25px;
-  bottom: 23px;
+  right: 20px;
+  bottom: 15px;
+  z-index: 2;
   color: var(--card-accent);
 }
 
@@ -579,14 +581,20 @@
   }
 
   .location-card-top {
-    min-height: 135px;
+    min-height: 100px;
+    height: 100px;
+    padding: 15px;
   }
 
-  .location-card-logo {
-    width: 80px;
-    height: 80px;
-    top: 12px;
-    right: 14px;
+  .location-card-number {
+    font-size: 48px;
+  }
+
+  .location-card-pin {
+    right: 17px;
+    bottom: 13px;
+    width: 22px;
+    height: 22px;
   }
 
   .location-card-content {
@@ -680,7 +688,7 @@
   }
 
   .location-card-title h3 {
-    font-size: 23px;
+    font-size: 20px;
   }
 
   .locations-choice-copy h2 {
@@ -701,14 +709,13 @@
 ========================================= */
 
 @media (max-width: 380px) {
-  .location-card-number {
-    font-size: 54px;
+  .location-card-top {
+    min-height: 90px;
+    height: 90px;
   }
 
-  .location-card-logo {
-    width: 80px;
-    height: 80px;
-    right: 12px;
+  .location-card-number {
+    font-size: 44px;
   }
 
   .location-card-content h3 {

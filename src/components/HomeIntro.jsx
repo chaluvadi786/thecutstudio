@@ -17,7 +17,7 @@ function HomeIntro() {
           </span>
 
           <h2>
-            MORE THAN A CHAIR
+            MORE THAN A CHAIR <br/>
             A PLACE TO BUILD YOUR NAME
           </h2>
 

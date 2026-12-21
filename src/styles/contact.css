@@ -482,7 +482,7 @@
   margin: 15px 0;
   color: var(--cp-heading);
   font-family: var(--cp-font-heading);
-  font-size: clamp(40px, 4.2vw, 52px);
+  font-size: clamp(36px, 3.8vw, 48px);
   font-weight: 600;
   line-height: 1.17;
 }
@@ -977,7 +977,7 @@
   color: var(--cp-yellow);
   font-family: var(--cp-font-body);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 1.8px;
 }
 
@@ -986,7 +986,7 @@
   margin: 13px auto;
   color: #fff;
   font-family: var(--cp-font-heading);
-  font-size: clamp(34px, 4.2vw, 48px);
+  font-size: clamp(24px, 4.2vw, 36px);
   font-weight: 600;
   line-height: 1.2;
 }

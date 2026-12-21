@@ -129,7 +129,7 @@ function StationRentals() {
 
             <span className="sr-eyebrow">
               <Scissors size={18} />
-              YOUR CAREER YOUR CHOICE
+              YOUR CAREER,YOUR CHOICE
             </span>
 
             <h2>

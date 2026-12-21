@@ -121,13 +121,11 @@ function Contact() {
             <div className="contact-art-circle circle-small"></div>
 
             <div className="contact-art-card">
-              <div className="contact-art-icon">
-  <img
-    src={contactImage}
-    alt="The Cut Studio"
-    className="contact-art-image"
-  />
+              
+ <div className="contact-art-icon">
+  <Scissors size={38} strokeWidth={1.8} />
 </div>
+
               <span>THE CUT STUDIO</span>
               <strong>Your Next Professional Destination</strong>
             </div>

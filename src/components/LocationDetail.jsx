@@ -38,14 +38,14 @@ function LocationDetail({ location }) {
         <div className="ld-container ld-hero-inner">
           <div className="ld-hero-content">
             <span className="ld-eyebrow">
-              <MapPin size={16} />
-              THE CUT STUDIO  {location.name.toUpperCase()}
+              
+              THE CUT STUDIO  @ {location.name.toUpperCase()}
             </span>
 
             <h1>{location.headline}</h1>
 
             <p className="ld-hero-address">
-              <MapPin size={18} />
+              
               {location.address}
             </p>
 

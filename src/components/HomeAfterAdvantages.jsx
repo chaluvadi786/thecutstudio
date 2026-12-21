@@ -29,7 +29,7 @@ const locations = [
     state: 'TX',
     image: littleElmImage,
     description:
-      'Find The Cut Studio along West Eldorado Parkway, a high-traffic corridor in Little Elm.',
+      'Find The Cut Studio along West Eldorado Parkway, a high-traffic location in Little Elm.',
     link: '/locations/little-elm',
     
   },
@@ -139,7 +139,7 @@ function HomeAfterAdvantages() {
                 <div className="location-card-content">
 
                   <div className="location-card-title">
-                    <MapPin size={23} />
+                    
                     <h3>
                       {location.name}, {location.state}
                     </h3>

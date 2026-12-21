@@ -217,7 +217,7 @@ function Amenities() {
             </div>
 
             <div>
-              <h2>Designed for Professionals, Built for Comfort</h2>
+              <h2>Designed for Professionals <br/>Built for Comfort</h2>
               <span className="am-gold-rule"></span>
             </div>
           </div>

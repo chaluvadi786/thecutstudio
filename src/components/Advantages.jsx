@@ -24,7 +24,7 @@ const advantages = [
   },
   {
     icon: MapPin,
-    title: 'Prime DFW Corridors',
+    title: 'Prime DFW Locations',
     description:
       'High-visibility storefronts with abundant parking and built-in neighborhood and school foot traffic.',
     className: 'advantage-green'

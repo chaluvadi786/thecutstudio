@@ -12,7 +12,6 @@ import {
 } from 'lucide-react';
 
 import Footer from '../components/Footer';
-import logo from '../assets/logocircle.png';
 import '../styles/locations.css';
 import SEO from '../components/SEO';
 
@@ -32,7 +31,7 @@ const locations = [
     ],
     path: '/locations/aubrey',
     theme: 'blue',
-    number: '01'
+    number: 1
   },
   {
     name: 'Little Elm',
@@ -48,7 +47,7 @@ const locations = [
     ],
     path: '/locations/little-elm',
     theme: 'purple',
-    number: '02'
+    number: 2
   },
   {
     name: 'Seagoville',
@@ -64,30 +63,29 @@ const locations = [
     ],
     path: '/locations/seagoville',
     theme: 'green',
-    number: '03'
+    number: 3
   }
 ];
 
 function LocationCard({ location }) {
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.address)}`;
+  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    location.address
+  )}`;
 
   return (
     <article className={`location-card location-card-${location.theme}`}>
       <div className="location-card-top">
+
         <span className="location-card-number">
           {location.number}
         </span>
 
-        <img
-          src={logo}
-          alt="The Cut Studio"
-          className="location-card-logo"
-        />
+        
 
-        <MapPin size={25} className="location-card-pin" />
       </div>
 
       <div className="location-card-content">
+
         <span className="location-corridor">
           {location.corridor}
         </span>
@@ -133,6 +131,7 @@ function LocationCard({ location }) {
           Explore {location.name} Studio
           <ArrowRight size={18} />
         </Link>
+
       </div>
     </article>
   );
@@ -153,6 +152,7 @@ function Locations() {
         <div className="locations-container">
 
           <div className="locations-section-heading">
+
             <span className="locations-section-label">
               EXPLORE OUR LOCATIONS
             </span>
@@ -163,6 +163,7 @@ function Locations() {
               Three locations across the DFW area. Explore each studio
               and discover its surrounding community
             </p>
+
           </div>
 
           <div className="locations-grid">
@@ -178,6 +179,7 @@ function Locations() {
       </section>
 
       <Footer />
+
     </main>
   );
 }
