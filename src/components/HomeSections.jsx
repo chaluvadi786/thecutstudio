@@ -10,7 +10,7 @@ import {
 import interiorImage from '../assets/hero1.png';
 import chairImage from '../assets/hero3.png';
 import exteriorImage from '../assets/hero2.png';
-import moreImage from '../assets/morethan-new.png';
+import moreImage from '../assets/saloon8.jpeg';
 
 import '../styles/home-sections.css';
 

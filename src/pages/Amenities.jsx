@@ -19,16 +19,16 @@ import {
 
 import Footer from '../components/Footer';
 import amenitiesBg from '../assets/amenitiesbg.png';
-import studioInterior from '../assets/hero3.png';
-import studioImage from '../assets/hero2.png';
+import studioInterior from '../assets/saloon6.jpeg';
+import studioImage from '../assets/saloon10.jpeg';
 import '../styles/amenities.css';
 import SEO from '../components/SEO';
-import stationImage from '../assets/1.png';
-import chairImage from '../assets/2.png';
-import mirrorImage from '../assets/3.png';
-import shampooImage from '../assets/4.png';
-import breakroomImage from '../assets/5.png';
-import interiorImage from '../assets/6.png';
+import stationImage from '../assets/saloon7.jpeg';
+import chairImage from '../assets/chair2.jpeg';
+import mirrorImage from '../assets/mirror1.jpeg';
+import shampooImage from '../assets/facewash.jpeg';
+import breakroomImage from '../assets/refrigirator.jpeg';
+import interiorImage from '../assets/saloon10.jpeg';
 
 const stationFeatures = [
   {

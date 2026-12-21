@@ -7,10 +7,10 @@ import {
   Navigation
 } from 'lucide-react';
 
-import chairImage from '../assets/hero3.png';
-import aubreyImage from '../assets/location1.png';
-import littleElmImage from '../assets/location2.png';
-import seagovilleImage from '../assets/location3.png';
+import chairImage from '../assets/saloon8.jpeg';
+import aubreyImage from '../assets/saloon10.jpeg';
+import littleElmImage from '../assets/saloon3.jpeg';
+import seagovilleImage from '../assets/saloon4.jpeg';
 
 import '../styles/home-after-advantages.css';
 

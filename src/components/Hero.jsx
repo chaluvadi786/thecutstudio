@@ -2,8 +2,8 @@
 import { useEffect, useState } from 'react';
 
 import hero1 from '../assets/hero1.png';
-import hero2 from '../assets/hero2.png';
-import hero3 from '../assets/hero3.png';
+import hero2 from '../assets/saloon10.jpeg';
+import hero3 from '../assets/saloon6.jpeg';
 
 import '../styles/hero.css';
 

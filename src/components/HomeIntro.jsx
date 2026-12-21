@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router-dom';
 import { ArrowRight, Scissors } from 'lucide-react';
-import interiorImage from '../assets/more.png';
+import interiorImage from '../assets/saloon2.jpeg';
 
 function HomeIntro() {
   return (
@@ -17,7 +17,7 @@ function HomeIntro() {
           </span>
 
           <h2>
-            MORE THAN A CHAIR <br/>
+            MORE THAN A CHAIR
             A PLACE TO BUILD YOUR NAME
           </h2>
 

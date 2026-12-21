@@ -14,8 +14,8 @@ import {
   ClipboardCheck
 } from 'lucide-react';
 
-import studioInterior from '../assets/studio-interior.png';
-import stationDetail from '../assets/station-detail.png';
+import studioInterior from '../assets/saloon10.jpeg';
+import stationDetail from '../assets/chair.jpeg';
 import rentalsBg from '../assets/rentalsbg.png';
 
 import Footer from './Footer';
